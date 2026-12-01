@@ -331,6 +331,61 @@ html[dir=rtl] .section h2{font-size:clamp(1.9rem,3.3vw,3rem);line-height:1.4;let
  #contact>.wrap>.contact-grid{grid-template-columns:1fr!important}
 }
 
+
+/* FINAL CONTACT SECTION LAYOUT: heading beside a 2x2 contact-card grid */
+#contact>.wrap{
+ display:grid!important;
+ grid-template-columns:minmax(210px,.72fr) minmax(0,1.28fr)!important;
+ grid-template-areas:"contact-title contact-cards"!important;
+ column-gap:clamp(28px,5vw,76px)!important;
+ row-gap:24px!important;
+ align-items:start!important;
+}
+#contact>.wrap>.contact-heading{
+ grid-area:contact-title!important;
+ position:static!important;
+ width:100%!important;
+ max-width:340px!important;
+ margin:0!important;
+ justify-self:start!important;
+ align-self:start!important;
+ text-align:start!important;
+}
+#contact>.wrap>.contact-heading .num,
+#contact>.wrap>.contact-heading h2,
+#contact>.wrap>.contact-heading p{
+ text-align:start!important;
+ margin-inline:0!important;
+}
+#contact>.wrap>.contact-grid{
+ grid-area:contact-cards!important;
+ display:grid!important;
+ grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ gap:14px!important;
+ min-width:0!important;
+ align-self:start!important;
+}
+#contact .contact-tile{min-width:0}
+@media(max-width:850px){
+ #contact>.wrap{
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-template-areas:"contact-title" "contact-cards"!important;
+  gap:24px!important;
+ }
+ #contact>.wrap>.contact-heading{
+  grid-area:contact-title!important;
+  max-width:none!important;
+  width:100%!important;
+ }
+ #contact>.wrap>.contact-grid{
+  grid-area:contact-cards!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+ }
+}
+@media(max-width:560px){
+ #contact>.wrap>.contact-grid{grid-template-columns:1fr!important}
+}
+
 </style></head>
 <body><div id="progress"></div><div class="ambient" aria-hidden="true"><i class="orb one"></i><i class="orb two"></i><i class="orb three"></i></div>
 <header class="top"><div class="wrap nav"><a class="logo" href="#home">OG</a><nav class="links" id="links"><a href="#about" data-k="navAbout">About</a><a href="#education" data-k="navEducation">Education</a><a href="#courses" data-k="navCourses">Courses</a><a href="#projects" data-k="navProjects">Projects</a><a href="#contact" data-k="navContact">Contact</a></nav><div class="actions"><button class="iconbtn" id="lang" aria-label="Change language">فا</button><button class="iconbtn" id="theme" aria-label="Toggle theme">☼</button><button class="iconbtn" onclick="window.print()" aria-label="Print résumé">↓</button><button class="iconbtn menu" id="menu" aria-label="Open menu">☰</button></div></div></header>
