@@ -60,7 +60,61 @@
 @media(max-width:850px){.hero:after{width:280px;height:280px;right:0;top:35%;opacity:.55}}
 @media(prefers-reduced-motion:reduce){.ambient:after,.orb,.hero:after,.pill,.btn.primary,.portrait,.section-head .num{animation:none!important}}
 
-.grades-wrap{margin-top:24px}.grades-heading{display:flex;align-items:center;gap:14px;margin:0 0 14px}.grades-heading h3{margin:0;font-size:1.15rem}.grades-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.grade{padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:15px}.grade span{color:var(--muted);font-size:.92rem}.grade strong{color:var(--cyan);font-size:1.25rem;font-variant-numeric:tabular-nums;white-space:nowrap}@media(max-width:650px){.grades-grid{grid-template-columns:1fr}.grade{padding:16px}}</style></head>
+.grades-wrap{margin-top:24px}.grades-heading{display:flex;align-items:center;gap:14px;margin:0 0 14px}.grades-heading h3{margin:0;font-size:1.15rem}.grades-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.grade{padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:15px}.grade span{color:var(--muted);font-size:.92rem}.grade strong{color:var(--cyan);font-size:1.25rem;font-variant-numeric:tabular-nums;white-space:nowrap}@media(max-width:650px){.grades-grid{grid-template-columns:1fr}.grade{padding:16px}}
+/* Responsive, theme and RTL stability fixes */
+:root{
+ --shadow-soft:0 8px 28px #00000014;
+ --shadow-card:0 14px 42px #00000020;
+ --shadow-hover:0 20px 48px #00000026;
+}
+[data-theme="light"]{
+ --shadow-soft:0 8px 26px #24365b0d;
+ --shadow-card:0 14px 38px #24365b12;
+ --shadow-hover:0 18px 42px #24365b18;
+}
+.pill{box-shadow:var(--shadow-soft)}
+.glass{box-shadow:var(--shadow-card)}
+.btn:hover{box-shadow:var(--shadow-soft)}
+.project:hover,.course:hover,.contact-tile:hover{box-shadow:var(--shadow-hover)}
+.orb{mix-blend-mode:normal}
+[data-theme="light"] .orb{opacity:.10}
+[data-theme="light"] .ambient:after{opacity:.28}
+html[dir="rtl"] .links{ text-align:right }
+html[dir="rtl"] .nav{direction:rtl}
+html[dir="rtl"] .actions{direction:ltr}
+html[dir="rtl"] .section-head,
+html[dir="rtl"] .grades-heading,
+html[dir="rtl"] .grade,
+html[dir="rtl"] .edu-card,
+html[dir="rtl"] .contact-tile{direction:rtl}
+html[dir="rtl"] .social,
+html[dir="rtl"] .cta{direction:rtl}
+@media(max-width:650px){
+ .hero:after{display:none}
+ .ambient:after{display:none}
+ .orb{filter:blur(115px);opacity:.11;animation:none!important}
+ [data-theme="light"] .orb{opacity:.07}
+ .visual{animation:none}
+ .portrait{animation:none;box-shadow:var(--shadow-card)}
+ .glass:hover,.project:hover,.course:hover,.contact-tile:hover{
+  transform:none;box-shadow:var(--shadow-card)
+ }
+ .glass:after{display:none}
+ .links{align-items:stretch}
+ .links a{width:100%;padding:5px 8px}
+ .hero{gap:38px}
+ .portrait img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
+ .section-head{gap:12px}
+ .contact-detail strong{font-size:.88rem}
+}
+@media(hover:none){
+ .glass:hover,.project:hover,.course:hover,.contact-tile:hover,.btn:hover{
+  transform:none;box-shadow:var(--shadow-card)
+ }
+ .glass:after{display:none}
+}
+
+</style></head>
 <body><div id="progress"></div><div class="ambient" aria-hidden="true"><i class="orb one"></i><i class="orb two"></i><i class="orb three"></i></div>
 <header class="top"><div class="wrap nav"><a class="logo" href="#home">OG<b>.</b></a><nav class="links" id="links"><a href="#about" data-k="navAbout">About</a><a href="#education" data-k="navEducation">Education</a><a href="#courses" data-k="navCourses">Courses</a><a href="#projects" data-k="navProjects">Projects</a><a href="#contact" data-k="navContact">Contact</a></nav><div class="actions"><button class="iconbtn" id="lang" aria-label="Change language">فا</button><button class="iconbtn" id="theme" aria-label="Toggle theme">☼</button><button class="iconbtn" onclick="window.print()" aria-label="Print résumé">↓</button><button class="iconbtn menu" id="menu" aria-label="Open menu">☰</button></div></div></header>
 <main id="home"><section class="wrap hero"><div class="hero-copy"><span class="pill"><i class="dot"></i><span data-k="status">Computer Engineering student · Open to opportunities</span></span><p class="kicker" data-k="eyebrow">OMIDREZA GHORBANI · COMPUTER ENGINEER</p><h1><span data-k="hello">Hello</span></h1><p class="lead" data-k="lead">I’m Omidreza Ghorbani, a Computer Engineering student at Amirkabir University of Technology, interested in software development, computer systems, and solving practical problems through code.</p><div class="cta"><a class="btn primary" href="#courses" data-k="work">Explore courses ↗</a><a class="btn" href="#contact" data-k="connect">Connect with me</a></div><div class="social"><a href="https://github.com/omidreza-ghorbani" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/omidreza-ghorbani/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div><aside class="visual"><div class="portrait"><img src="./profile.jpg" alt="Omidreza Ghorbani"></div></aside></section>
@@ -91,7 +145,7 @@ fa:{navAbout:"درباره من",navEducation:"تحصیلات",navCourses:"دو�
 let lang="en";const root=document.documentElement;
 function setLang(x){lang=x;root.lang=x;root.dir=x==="fa"?"rtl":"ltr";document.querySelectorAll("[data-k]").forEach(e=>{const k=e.dataset.k;if(T[x][k])e.textContent=T[x][k]});document.getElementById("lang").textContent=x==="en"?"فا":"EN";document.title=x==="fa"?"امیدرضا قربانی | رزومه و نمونه‌کار":"Omidreza Ghorbani | Portfolio";document.documentElement.style.setProperty("--font",x==="fa"?"Vazirmatn":"DM Sans")}
 document.getElementById("lang").addEventListener("click",()=>setLang(lang==="en"?"fa":"en"));
-document.getElementById("theme").addEventListener("click",()=>{root.dataset.theme=root.dataset.theme==="light"?"dark":"light";document.getElementById("theme").textContent=root.dataset.theme==="light"?"☾":"☼"});
+document.getElementById("theme").addEventListener("click",()=>{root.dataset.theme=root.dataset.theme==="light"?"dark":"light";document.getElementById("theme").textContent=root.dataset.theme==="light"?"☾":"☼";const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=root.dataset.theme==="light"?"#f4f6fc":"#080b16"});
 document.getElementById("menu").addEventListener("click",()=>document.getElementById("links").classList.toggle("open"));
 document.querySelectorAll(".links a").forEach(a=>a.addEventListener("click",()=>document.getElementById("links").classList.remove("open")));
 document.getElementById("year").textContent=new Date().getFullYear();
