@@ -251,6 +251,35 @@ html[dir=rtl] .section h2{font-size:clamp(1.9rem,3.3vw,3rem);line-height:1.4;let
 @media(hover:none){.glass:hover{transform:none;box-shadow:0 12px 40px #00000014}}
 @media(prefers-reduced-motion:reduce){.glass,.reveal{transition:none!important}}
 
+
+/* Targeted layout refinements: contact heading alignment + smaller portrait */
+#contact .contact-heading{
+ text-align:start!important;
+ margin:0!important;
+ width:100%;
+ max-width:none;
+ justify-self:start;
+ align-self:start;
+ position:sticky;
+ top:115px;
+}
+#contact .contact-heading h2{margin-left:0;margin-right:0;text-align:start}
+#contact .contact-heading p{margin-left:0;margin-right:0;text-align:start}
+#contact .section-head{ text-align:start }
+.hero .visual{max-width:360px}
+.hero .portrait img{height:430px}
+@media(max-width:850px){
+ #contact .contact-heading{position:static;justify-self:stretch}
+ .hero .visual{max-width:320px}
+ .hero .portrait img{height:380px}
+}
+@media(max-width:650px){
+ .hero .visual{max-width:min(68%,290px)}
+ .hero .portrait img{height:auto;aspect-ratio:4/5}
+ #contact .contact-heading{width:100%;text-align:start!important}
+ #contact .contact-heading h2,#contact .contact-heading p{text-align:start}
+}
+
 </style></head>
 <body><div id="progress"></div><div class="ambient" aria-hidden="true"><i class="orb one"></i><i class="orb two"></i><i class="orb three"></i></div>
 <header class="top"><div class="wrap nav"><a class="logo" href="#home">OG</a><nav class="links" id="links"><a href="#about" data-k="navAbout">About</a><a href="#education" data-k="navEducation">Education</a><a href="#courses" data-k="navCourses">Courses</a><a href="#projects" data-k="navProjects">Projects</a><a href="#contact" data-k="navContact">Contact</a></nav><div class="actions"><button class="iconbtn" id="lang" aria-label="Change language">فا</button><button class="iconbtn" id="theme" aria-label="Toggle theme">☼</button><button class="iconbtn" onclick="window.print()" aria-label="Print résumé">↓</button><button class="iconbtn menu" id="menu" aria-label="Open menu">☰</button></div></div></header>
