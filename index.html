@@ -386,6 +386,21 @@ html[dir=rtl] .section h2{font-size:clamp(1.9rem,3.3vw,3rem);line-height:1.4;let
  #contact>.wrap>.contact-grid{grid-template-columns:1fr!important}
 }
 
+
+/* Contact heading uses the same inner structure as sections 01–04 */
+#contact>.wrap>.contact-heading{display:block!important;text-align:start!important}
+#contact>.wrap>.contact-heading>div{max-width:300px}
+#contact>.wrap>.contact-heading .num,
+#contact>.wrap>.contact-heading h2,
+#contact>.wrap>.contact-heading .section-intro{
+ text-align:start!important;margin-inline:0!important
+}
+#contact>.wrap>.contact-heading .section-intro{max-width:340px}
+@media(max-width:850px){
+ #contact>.wrap>.contact-heading>div,
+ #contact>.wrap>.contact-heading .section-intro{max-width:none}
+}
+
 </style></head>
 <body><div id="progress"></div><div class="ambient" aria-hidden="true"><i class="orb one"></i><i class="orb two"></i><i class="orb three"></i></div>
 <header class="top"><div class="wrap nav"><a class="logo" href="#home">OG</a><nav class="links" id="links"><a href="#about" data-k="navAbout">About</a><a href="#education" data-k="navEducation">Education</a><a href="#courses" data-k="navCourses">Courses</a><a href="#projects" data-k="navProjects">Projects</a><a href="#contact" data-k="navContact">Contact</a></nav><div class="actions"><button class="iconbtn" id="lang" aria-label="Change language">فا</button><button class="iconbtn" id="theme" aria-label="Toggle theme">☼</button><button class="iconbtn" onclick="window.print()" aria-label="Print résumé">↓</button><button class="iconbtn menu" id="menu" aria-label="Open menu">☰</button></div></div></header>
@@ -404,7 +419,7 @@ html[dir=rtl] .section h2{font-size:clamp(1.9rem,3.3vw,3rem);line-height:1.4;let
 <article class="glass project reveal"><div class="project-head"><span class="project-no">PROJECT / 03</span><a class="project-arrow" href="https://github.com/omidreza-ghorbani/pacman" target="_blank" rel="noopener">↗</a></div><h3>Pac-Man Mini Game</h3><p data-k="pacText">A Pac-Man game built in C with Raylib, including sound effects, a high-score table, and a replay feature.</p><div class="chips"><span class="chip">C</span><span class="chip">Raylib</span><span class="chip">Game Development</span></div><a class="repo" href="https://github.com/omidreza-ghorbani/pacman" target="_blank" rel="noopener" data-k="repo">View repository ↗</a></article>
 <article class="glass project reveal delay1"><div class="project-head"><span class="project-no">PROJECT / 04</span><a class="project-arrow" href="https://github.com/omidreza-ghorbani/simple-fernet-tool" target="_blank" rel="noopener">↗</a></div><h3>Simple Fernet Tool</h3><p data-k="fernetText">A small utility for generating encryption keys and encrypting or decrypting text with Fernet.</p><div class="chips"><span class="chip">Python</span><span class="chip">Cryptography</span><span class="chip">Fernet</span></div><a class="repo" href="https://github.com/omidreza-ghorbani/simple-fernet-tool" target="_blank" rel="noopener" data-k="repo">View repository ↗</a></article>
 </div></div></section>
-<section class="section" id="contact"><div class="wrap"><div class="contact-heading reveal"><span class="num">05 / <span data-k="contactLabel">LET'S CONNECT</span></span><h2 data-k="contactTitle">Let’s build something great.</h2><p data-k="contactText">Have a project, an idea, or an opportunity? I’d love to hear from you.</p></div><div class="contact-grid">
+<section class="section" id="contact"><div class="wrap"><div class="section-head contact-heading reveal"><div><span class="num">05 / <span data-k="contactLabel">LET'S CONNECT</span></span><h2 data-k="contactTitle">Let’s build something great.</h2></div><p class="section-intro" data-k="contactText">Have a project, an idea, or an opportunity? I’d love to hear from you.</p></div><div class="contact-grid">
 <a class="contact-tile glass reveal" href="mailto:ghorbani.402c@gmail.com"><span class="contact-symbol">✉</span><span class="contact-detail"><small data-k="emailLabel">EMAIL</small><strong>ghorbani.402c@gmail.com</strong></span><span class="contact-arrow">↗</span></a>
 <a class="contact-tile glass reveal delay1" href="https://t.me/rn_gh" target="_blank" rel="noopener"><span class="contact-symbol">➤</span><span class="contact-detail"><small>TELEGRAM</small><strong>@rn_gh</strong></span><span class="contact-arrow">↗</span></a>
 <a class="contact-tile glass reveal delay2" href="https://www.linkedin.com/in/omidreza-ghorbani/" target="_blank" rel="noopener"><span class="contact-symbol">in</span><span class="contact-detail"><small>LINKEDIN</small><strong>Omidreza Ghorbani</strong></span><span class="contact-arrow">↗</span></a>
