@@ -401,6 +401,21 @@ html[dir=rtl] .section h2{font-size:clamp(1.9rem,3.3vw,3rem);line-height:1.4;let
  #contact>.wrap>.contact-heading .section-intro{max-width:none}
 }
 
+
+/* Mobile grid bug fix: section content was being forced into an off-screen second column */
+@media(max-width:850px){
+ .section>.wrap>:not(.section-head){
+  grid-column:1!important;
+  min-width:0!important;
+ }
+ #projects>.wrap>.projects{
+  grid-column:1!important;
+  width:100%;
+  min-width:0;
+ }
+ #projects .project{min-width:0}
+}
+
 </style></head>
 <body><div id="progress"></div><div class="ambient" aria-hidden="true"><i class="orb one"></i><i class="orb two"></i><i class="orb three"></i></div>
 <header class="top"><div class="wrap nav"><a class="logo" href="#home">OG</a><nav class="links" id="links"><a href="#about" data-k="navAbout">About</a><a href="#education" data-k="navEducation">Education</a><a href="#courses" data-k="navCourses">Courses</a><a href="#projects" data-k="navProjects">Projects</a><a href="#contact" data-k="navContact">Contact</a></nav><div class="actions"><button class="iconbtn" id="lang" aria-label="Change language">فا</button><button class="iconbtn" id="theme" aria-label="Toggle theme">☼</button><button class="iconbtn" onclick="window.print()" aria-label="Print résumé">↓</button><button class="iconbtn menu" id="menu" aria-label="Open menu">☰</button></div></div></header>
