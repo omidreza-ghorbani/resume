@@ -478,15 +478,3 @@ const progress=document.getElementById("progress");function updateProgress(){con
 const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
 const sections=[...document.querySelectorAll("main section[id]")],navLinks=[...document.querySelectorAll(".links a")];const navObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)navLinks.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-35% 0px -55% 0px"});sections.forEach(s=>navObserver.observe(s));
 </script></body></html>
-
-/* Precise RTL alignment for the contact section number/label */
-html[dir="rtl"] #contact>.wrap>.contact-heading>div{
- width:100%!important;
-}
-html[dir="rtl"] #contact>.wrap>.contact-heading .num{
- display:flex!important;
- width:100%!important;
- justify-content:flex-end!important;
- direction:ltr!important;
- text-align:right!important;
-}
