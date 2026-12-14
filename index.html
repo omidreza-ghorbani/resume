@@ -1,543 +1,3020 @@
 <!doctype html>
 <html lang="en" dir="ltr" data-theme="dark" translate="no" class="notranslate">
+
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Omidreza Ghorbani — Computer Engineering student at Amirkabir University of Technology">
-<meta name="theme-color" content="#080b16">
-<meta name="google" content="notranslate">
-<title>Omidreza Ghorbani | Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:dark;--bg:#080b16;--panel:#101629;--panel2:#151e34;--text:#f2f5ff;--muted:#9aa7c2;--line:#ffffff16;--accent:#8d9bff;--cyan:#62e8d1;--pink:#d28bff;--shadow:0 24px 80px #0007}
-[data-theme=light]{color-scheme:light;--bg:#f4f6fc;--panel:#fff;--panel2:#edf1fa;--text:#151d34;--muted:#64708a;--line:#19284a1a;--accent:#5368e8;--cyan:#008f79;--pink:#a34dd1;--shadow:0 24px 70px #24365b16}
-*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.8 "DM Sans",sans-serif;overflow-x:hidden}html[lang=fa] body{font-family:"Vazirmatn",sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;cursor:pointer}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
-#progress{position:fixed;z-index:30;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--cyan),var(--pink));box-shadow:0 0 15px var(--cyan)}
-.ambient{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}.orb{position:absolute;width:480px;height:480px;border-radius:50%;filter:blur(100px);opacity:.17;animation:drift 18s ease-in-out infinite alternate}.orb.one{background:#615cff;top:-210px;left:-150px}.orb.two{background:#00c7a6;right:-190px;top:35%;animation-delay:-6s}.orb.three{background:#b24bff;bottom:-300px;left:35%;animation-delay:-10s}@keyframes drift{to{transform:translate(100px,80px) scale(1.2)}}
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(22px);border-bottom:1px solid var(--line)}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{font-size:1.35rem;font-weight:800;letter-spacing:-.08em}.logo b{color:var(--cyan)}.links,.actions{display:flex;align-items:center;gap:22px}.links{font-size:.9rem;color:var(--muted)}.links a{transition:color .25s}.links a:hover,.links a.active{color:var(--cyan)}.actions{gap:9px}.iconbtn{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:8px 12px;transition:.25s}.iconbtn:hover{border-color:var(--accent);transform:translateY(-2px)}.menu{display:none}
-.hero{min-height:calc(100svh - 76px);display:grid;grid-template-columns:1.12fr .88fr;align-items:center;gap:7%;padding:80px 0 95px;position:relative}.hero-copy{position:relative;z-index:1}.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--line);background:var(--panel);padding:7px 13px;border-radius:99px;color:var(--muted);font-size:.82rem;box-shadow:0 8px 35px #0002}.dot{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 0 5px color-mix(in srgb,var(--cyan) 17%,transparent);animation:pulse 2s infinite}@keyframes pulse{50%{box-shadow:0 0 0 9px transparent}}
-.kicker{margin:25px 0 8px;color:var(--cyan);font-size:.78rem;font-weight:700;letter-spacing:.18em}html[dir=rtl] .kicker{letter-spacing:0}h1{font-size:clamp(3rem,7vw,6.1rem);line-height:1.04;letter-spacing:-.075em;margin:12px 0 20px;font-weight:800}html[dir=rtl] h1,html[dir=rtl] h2{letter-spacing:0;line-height:1.35}.gradient{background:linear-gradient(100deg,var(--accent),var(--cyan) 65%,var(--pink));background-clip:text;-webkit-background-clip:text;color:transparent}.lead{max-width:660px;color:var(--muted);font-size:1.08rem;line-height:2}.cta{display:flex;gap:12px;flex-wrap:wrap;margin:29px 0 22px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 18px;border:1px solid var(--line);border-radius:13px;background:var(--panel);font-weight:700;transition:transform .25s,border-color .25s,box-shadow .25s}.btn:hover{transform:translateY(-4px);border-color:var(--accent);box-shadow:0 12px 35px #0003}.btn.primary{border:0;color:#08101b;background:linear-gradient(110deg,var(--cyan),#a1f4df);box-shadow:0 8px 30px #62e8d133}.social{display:flex;gap:20px;color:var(--muted);font-size:.9rem}.social a{transition:color .2s}.social a:hover{color:var(--cyan)}
-.visual{position:relative;max-width:440px;margin-inline:auto;width:100%;animation:float 7s ease-in-out infinite}@keyframes float{50%{transform:translateY(-13px)}}.visual:before,.visual:after{display:none}.portrait{padding:9px;border:1px solid var(--line);border-radius:24px;background:var(--panel);box-shadow:var(--shadow);transform:none;overflow:hidden}.portrait img{display:block;width:100%;height:440px;object-fit:cover;object-position:70% 32%;border-radius:16px;filter:none}.portrait-meta{display:none}.mini-tag{display:none}
-.section{padding:105px 0;border-top:1px solid var(--line);position:relative}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:32px}.num{color:var(--cyan);font-size:.78rem;font-weight:800;letter-spacing:.16em;display:inline-flex;align-items:center;gap:.45em;direction:ltr;unicode-bidi:isolate}html[dir=rtl] .num span{direction:rtl;letter-spacing:0}.section h2{font-size:clamp(2rem,4vw,3rem);line-height:1.2;letter-spacing:-.055em;margin:8px 0}.section-intro{max-width:450px;color:var(--muted);margin:0}.glass{background:linear-gradient(145deg,color-mix(in srgb,var(--panel) 92%,var(--accent)),var(--panel));border:1px solid var(--line);border-radius:22px;box-shadow:0 16px 55px #0002;transition:transform .3s,border-color .3s}.glass:hover{transform:translateY(-5px);border-color:color-mix(in srgb,var(--cyan) 45%,var(--line))}
-.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:16px}.about-copy{padding:30px;color:var(--muted);font-size:1.02rem}.facts{padding:18px;display:grid;grid-template-columns:1fr;gap:12px}.fact{background:var(--panel2);padding:17px;border-radius:15px;min-height:76px;display:flex;align-items:center}.fact strong{font-size:1rem;line-height:1.6}
-.edu-card{padding:28px;display:grid;grid-template-columns:120px 1fr;gap:24px;align-items:start}.edu-mark{width:84px;height:84px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(140deg,var(--accent),var(--pink));color:white;font-size:1.8rem;font-weight:800;box-shadow:0 10px 35px #8d9bff44}.edu-card h3{margin:0 0 5px;font-size:1.2rem}.edu-card p{color:var(--muted);margin:12px 0 0}.edu-school{color:var(--cyan);font-weight:600}
-.courses{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.course{padding:25px;position:relative;overflow:hidden;min-height:210px}.course-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.course-tag{font-size:.76rem;color:var(--cyan);font-weight:700}.course-icon{width:43px;height:43px;border-radius:14px;display:grid;place-items:center;background:var(--panel2);color:var(--cyan);font-size:1.15rem}.course h3{margin:0 0 8px;font-size:1.12rem}.course p{color:var(--muted);font-size:.9rem;margin:0 0 18px}.course-link{display:inline-flex;color:var(--cyan);font-size:.86rem;font-weight:700}.course-note{margin-top:17px;color:var(--muted);font-size:.82rem}.chips{display:flex;gap:8px;flex-wrap:wrap}.chip{font-size:.79rem;color:var(--muted);background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:5px 10px;transition:.2s}.chip:hover{color:var(--cyan);border-color:var(--cyan);transform:translateY(-2px)}
-.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{padding:25px;position:relative;overflow:hidden;min-height:230px}.project:before{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:var(--accent);filter:blur(85px);opacity:.12;right:-60px;top:-70px;transition:opacity .3s}.project:hover:before{opacity:.35}.project-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px}.project-no{color:var(--cyan);font-size:.78rem;font-weight:800}.project-arrow{width:36px;height:36px;border:1px solid var(--line);border-radius:11px;display:grid;place-items:center;color:var(--cyan);transition:.25s}.project:hover .project-arrow{transform:translate(3px,-3px);background:var(--panel2)}html[dir=rtl] .project:hover .project-arrow{transform:translate(-3px,-3px)}.project h3{margin:0 0 8px;font-size:1.15rem}.project p{color:var(--muted);font-size:.92rem;margin:0 0 18px}.repo{display:inline-flex;color:var(--cyan);font-size:.86rem;font-weight:700;margin-top:17px}
-.contact-heading{text-align:center;max-width:720px;margin:0 auto 34px}.contact-heading h2{font-size:clamp(2.2rem,5vw,4rem);margin:12px 0;background:linear-gradient(100deg,var(--accent),var(--cyan),var(--pink));background-clip:text;-webkit-background-clip:text;color:transparent}.contact-heading p{color:var(--muted);font-size:1.02rem}.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.contact-tile{padding:22px;display:flex;align-items:center;gap:16px;min-width:0}.contact-symbol{width:52px;height:52px;flex:0 0 52px;border-radius:16px;display:grid;place-items:center;background:var(--panel2);color:var(--cyan);font-size:1.25rem;font-weight:800}.contact-detail{display:flex;flex-direction:column;min-width:0}.contact-detail small{color:var(--muted);font-size:.7rem;letter-spacing:.13em}.contact-detail strong{font-size:.94rem;overflow-wrap:anywhere}.contact-arrow{margin-inline-start:auto;color:var(--cyan);font-size:1.25rem;transition:transform .25s}.contact-tile:hover .contact-arrow{transform:translate(4px,-4px)}html[dir=rtl] .contact-tile:hover .contact-arrow{transform:translate(-4px,-4px)}.footer{padding:28px 0 35px;display:flex;justify-content:space-between;gap:15px;color:var(--muted);font-size:.83rem}
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}.reveal.visible{opacity:1;transform:translateY(0)}.delay1{transition-delay:.1s}.delay2{transition-delay:.2s}.delay3{transition-delay:.3s}
-@media(max-width:850px){.hero{grid-template-columns:1fr;gap:60px;padding:70px 0}.hero-copy{max-width:720px}.visual{max-width:390px}.portrait img{height:390px}.courses{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr}.section{padding:80px 0}}
-@media(max-width:650px){.wrap{width:min(100% - 30px,560px)}.nav{height:68px}.links{display:none;position:absolute;top:68px;left:15px;right:15px;background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:16px;box-shadow:var(--shadow);flex-direction:column;gap:14px}.links.open{display:flex}.menu{display:inline-flex}.hero{min-height:auto;padding:62px 0 75px}.portrait img{height:350px}.section{padding:68px 0}.section-head{display:block}.section-intro{margin-top:12px}.courses,.projects{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.edu-card{grid-template-columns:1fr}.edu-mark{width:65px;height:65px}.contact-grid{grid-template-columns:1fr}.contact-tile{padding:18px}.footer{display:block}.footer span{display:block;margin:5px 0}h1{font-size:clamp(2.8rem,14vw,4.4rem)}}
-@media(max-width:380px){.facts{grid-template-columns:1fr}.actions{gap:5px}.iconbtn{padding:7px 9px}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
-@media print{
-  @page{size:A4 portrait;margin:14mm 15mm}
-  :root{color-scheme:light;--bg:#fff;--panel:#fff;--panel2:#f3f5f9;--text:#172033;--muted:#4d5870;--line:#dce2ec;--accent:#4258c9;--cyan:#087d70;--pink:#9250b5;--shadow:none}
-  html,body{background:#fff!important;color:#172033!important;font-size:10pt;line-height:1.55;overflow:visible!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  body{font-family:"DM Sans","Vazirmatn",sans-serif}
-  html[lang=fa] body{font-family:"Vazirmatn","DM Sans",sans-serif}
-  *{animation:none!important;transition:none!important;text-shadow:none!important;box-shadow:none!important}
-  .top,#progress,.ambient,.cta,.social,.menu,.iconbtn{display:none!important}
-  .wrap{width:100%!important;max-width:none!important;margin:0!important}
-  main{display:block}
-  .hero{min-height:0!important;height:auto!important;grid-template-columns:minmax(0,1.35fr) minmax(38mm,.65fr)!important;gap:9mm!important;padding:0 0 8mm!important;align-items:center}
-  .hero-copy{max-width:none!important}
-  .pill{background:#f4f6fa!important;border:1px solid #dce2ec!important;color:#34405a!important;padding:4px 8px!important;font-size:8pt}
-  .kicker{margin:5mm 0 2mm!important;font-size:8pt!important}
-  h1{font-size:30pt!important;line-height:1.12!important;letter-spacing:0!important;margin:2mm 0 4mm!important;overflow-wrap:anywhere}
-  html[dir=rtl] h1{font-size:26pt!important;line-height:1.4!important}
-  .gradient{background:none!important;color:#354dbb!important;-webkit-text-fill-color:#354dbb!important}
-  .gradient:after{display:none!important}
-  .lead{font-size:10pt!important;line-height:1.7!important;color:#4d5870!important}
-  .visual{width:100%!important;max-width:48mm!important;margin:0 auto!important;transform:none!important}
-  .portrait{padding:2mm!important;border:1px solid #dce2ec!important;border-radius:4mm!important}
-  .portrait img{width:100%!important;height:48mm!important;object-fit:cover!important;border-radius:2mm!important}
-  .section{padding:7mm 0!important;border-top:1px solid #dce2ec!important;break-inside:auto!important;page-break-inside:auto!important}
-  .section-head{margin-bottom:4mm!important;break-after:avoid!important;page-break-after:avoid!important}
-  .section h2{font-size:19pt!important;line-height:1.3!important;margin:1mm 0!important}
-  .section-intro{font-size:9pt!important;color:#4d5870!important}
-  .num{font-size:8pt!important;color:#087d70!important}
-  .glass{background:#fff!important;border:1px solid #dce2ec!important;border-radius:3mm!important;break-inside:avoid!important;page-break-inside:avoid!important}
-  .glass:hover,.project:hover,.course:hover,.contact-tile:hover{transform:none!important}
-  .about-grid{grid-template-columns:1.15fr .85fr!important;gap:3mm!important}
-  .about-copy{padding:5mm!important;font-size:9.5pt!important}
-  .facts{padding:3mm!important;gap:2mm!important}
-  .fact{min-height:0!important;padding:3mm!important;background:#f5f7fb!important}
-  .fact strong{font-size:9pt!important}
-  .edu-card{grid-template-columns:18mm 1fr!important;gap:5mm!important;padding:5mm!important}
-  .edu-mark{width:15mm!important;height:15mm!important;border-radius:3mm!important;font-size:16pt!important}
-  .edu-card h3{font-size:11pt!important}
-  .edu-card p{font-size:9pt!important}
-  .grades-wrap{margin-top:5mm!important;break-inside:avoid!important;page-break-inside:avoid!important}
-  .grades-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:2mm!important}
-  .grade{padding:2.5mm 3mm!important}
-  .grade span{font-size:8.5pt!important}
-  .grade strong{font-size:10pt!important}
-  .courses,.projects{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:3mm!important}
-  .course,.project{min-height:0!important;padding:4mm!important}
-  .course-top,.project-head{margin-bottom:3mm!important}
-  .course h3,.project h3{font-size:10.5pt!important}
-  .course p,.project p{font-size:8.5pt!important;line-height:1.55!important;margin-bottom:2mm!important}
-  .course-note{font-size:8pt!important;margin-top:3mm!important}
-  .chip{font-size:7.5pt!important;padding:1mm 2mm!important}
-  .repo,.course-link{font-size:8pt!important}
-  .contact-heading{text-align:inherit!important;margin-bottom:4mm!important}
-  .contact-heading h2{background:none!important;color:#354dbb!important;-webkit-text-fill-color:#354dbb!important;font-size:22pt!important}
-  .contact-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:3mm!important}
-  .contact-tile{padding:4mm!important;gap:3mm!important}
-  .contact-symbol{width:10mm!important;height:10mm!important;flex-basis:10mm!important;font-size:10pt!important}
-  .contact-detail small{font-size:7pt!important}
-  .contact-detail strong{font-size:8.5pt!important}
-  .footer{padding:5mm 0 0!important;border-top:1px solid #dce2ec!important;font-size:8pt!important;color:#4d5870!important}
-  .reveal{opacity:1!important;transform:none!important}
-  a{color:inherit!important;text-decoration:none!important}
-  a[href^="mailto:"]{overflow-wrap:anywhere}
-}.hero{min-height:0;padding:20px 0}.visual{max-width:250px}.portrait img{height:230px}.section{padding:25px 0}.reveal{opacity:1;transform:none}}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description"
+    content="Omidreza Ghorbani — Computer Engineering student at Amirkabir University of Technology">
+  <meta name="theme-color" content="#080b16">
+  <meta name="google" content="notranslate">
+  <title>Omidreza Ghorbani | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #080b16;
+      --panel: #101629;
+      --panel2: #151e34;
+      --text: #f2f5ff;
+      --muted: #9aa7c2;
+      --line: #ffffff16;
+      --accent: #8d9bff;
+      --cyan: #62e8d1;
+      --pink: #d28bff;
+      --shadow: 0 24px 80px #0007
+    }
 
-/* richer motion + animated color atmosphere */
-.ambient:after{content:"";position:absolute;inset:-25%;background:conic-gradient(from 0deg at 50% 50%,transparent 0 18%,color-mix(in srgb,var(--accent) 10%,transparent) 25%,transparent 36%,color-mix(in srgb,var(--cyan) 9%,transparent) 54%,transparent 68%,color-mix(in srgb,var(--pink) 9%,transparent) 82%,transparent);filter:blur(75px);opacity:.75;animation:auroraSpin 42s linear infinite;transform-origin:center}
-@keyframes auroraSpin{to{transform:rotate(360deg)}}
-.orb{opacity:.23;mix-blend-mode:screen;will-change:transform}
-.orb.one{animation:driftA 17s ease-in-out infinite alternate}
-.orb.two{animation:driftB 22s ease-in-out infinite alternate}
-.orb.three{animation:driftC 19s ease-in-out infinite alternate}
-@keyframes driftA{0%{transform:translate(-25px,-10px) scale(.9)}100%{transform:translate(125px,110px) scale(1.25)}}
-@keyframes driftB{0%{transform:translate(20px,-35px) scale(1)}100%{transform:translate(-120px,90px) scale(1.3)}}
-@keyframes driftC{0%{transform:translate(-50px,30px) scale(1.1)}100%{transform:translate(90px,-95px) scale(.85)}}
-.hero:after{content:"";position:absolute;width:420px;height:420px;right:4%;top:12%;border-radius:50%;border:1px solid color-mix(in srgb,var(--accent) 20%,transparent);box-shadow:0 0 90px color-mix(in srgb,var(--accent) 12%,transparent),inset 0 0 80px color-mix(in srgb,var(--cyan) 8%,transparent);animation:ringBreath 8s ease-in-out infinite;pointer-events:none}
-@keyframes ringBreath{0%,100%{transform:scale(.92) rotate(0);opacity:.35}50%{transform:scale(1.08) rotate(18deg);opacity:.8}}
-.pill{animation:softGlow 5s ease-in-out infinite}
-@keyframes softGlow{0%,100%{box-shadow:0 8px 35px #0002,0 0 0 transparent}50%{box-shadow:0 8px 35px #0002,0 0 26px color-mix(in srgb,var(--cyan) 14%,transparent)}}
-.btn.primary{background-size:180% 180%;animation:buttonFlow 6s ease infinite}
-@keyframes buttonFlow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
-.glass{position:relative;isolation:isolate}
-.glass:after{content:"";position:absolute;inset:0;border-radius:inherit;background:linear-gradient(115deg,transparent 15%,color-mix(in srgb,var(--cyan) 8%,transparent) 48%,transparent 78%);opacity:0;transform:translateX(-35%);transition:opacity .45s,transform .7s;pointer-events:none;z-index:-1}
-.glass:hover:after{opacity:1;transform:translateX(15%)}
-.project,.course,.contact-tile{will-change:transform}
-.project:hover,.course:hover,.contact-tile:hover{transform:translateY(-8px) scale(1.012);box-shadow:0 24px 65px #0003}
-.contact-symbol{transition:transform .35s cubic-bezier(.2,.8,.2,1),background .35s}
-.contact-tile:hover .contact-symbol{transform:rotate(-8deg) scale(1.1);background:color-mix(in srgb,var(--cyan) 15%,var(--panel2))}
-.portrait{position:relative;animation:portraitPulse 9s ease-in-out infinite}
-@keyframes portraitPulse{0%,100%{box-shadow:var(--shadow)}50%{box-shadow:0 25px 90px color-mix(in srgb,var(--accent) 20%,transparent)}}
-.section-head .num{display:inline-block;animation:numFloat 5s ease-in-out infinite}
-@keyframes numFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
-@media(max-width:850px){.hero:after{width:280px;height:280px;right:0;top:35%;opacity:.55}}
-@media(prefers-reduced-motion:reduce){.ambient:after,.orb,.hero:after,.pill,.btn.primary,.portrait,.section-head .num{animation:none!important}}
+    [data-theme=light] {
+      color-scheme: light;
+      --bg: #f4f6fc;
+      --panel: #fff;
+      --panel2: #edf1fa;
+      --text: #151d34;
+      --muted: #64708a;
+      --line: #19284a1a;
+      --accent: #5368e8;
+      --cyan: #008f79;
+      --pink: #a34dd1;
+      --shadow: 0 24px 70px #24365b16
+    }
 
-.grades-wrap{margin-top:24px}.grades-heading{display:flex;align-items:center;gap:14px;margin:0 0 14px}.grades-heading h3{margin:0;font-size:1.15rem}.grades-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.grade{padding:18px 20px;display:flex;justify-content:space-between;align-items:center;gap:15px}.grade span{color:var(--muted);font-size:.92rem}.grade strong{color:var(--cyan);font-size:1.25rem;font-variant-numeric:tabular-nums;white-space:nowrap}@media(max-width:650px){.grades-grid{grid-template-columns:1fr}.grade{padding:16px}}
-/* Responsive, theme and RTL stability fixes */
-:root{
- --shadow-soft:0 8px 28px #00000014;
- --shadow-card:0 14px 42px #00000020;
- --shadow-hover:0 20px 48px #00000026;
-}
-[data-theme="light"]{
- --shadow-soft:0 8px 26px #24365b0d;
- --shadow-card:0 14px 38px #24365b12;
- --shadow-hover:0 18px 42px #24365b18;
-}
-.pill{box-shadow:var(--shadow-soft)}
-.glass{box-shadow:var(--shadow-card)}
-.btn:hover{box-shadow:var(--shadow-soft)}
-.project:hover,.course:hover,.contact-tile:hover{box-shadow:var(--shadow-hover)}
-.orb{mix-blend-mode:normal}
-[data-theme="light"] .orb{opacity:.10}
-[data-theme="light"] .ambient:after{opacity:.28}
-html[dir="rtl"] .links{ text-align:right }
-html[dir="rtl"] .nav{direction:rtl}
-html[dir="rtl"] .actions{direction:ltr}
-html[dir="rtl"] .section-head,
-html[dir="rtl"] .grades-heading,
-html[dir="rtl"] .grade,
-html[dir="rtl"] .edu-card,
-html[dir="rtl"] .contact-tile{direction:rtl}
-html[dir="rtl"] .social,
-html[dir="rtl"] .cta{direction:rtl}
-@media(max-width:650px){
- .hero:after{display:none}
- .ambient:after{display:none}
- .orb{filter:blur(115px);opacity:.11;animation:none!important}
- [data-theme="light"] .orb{opacity:.07}
- .visual{animation:none}
- .portrait{animation:none;box-shadow:var(--shadow-card)}
- .glass:hover,.project:hover,.course:hover,.contact-tile:hover{
-  transform:none;box-shadow:var(--shadow-card)
- }
- .glass:after{display:none}
- .links{align-items:stretch}
- .links a{width:100%;padding:5px 8px}
- .hero{gap:38px}
- .portrait img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover}
- .section-head{gap:12px}
- .contact-detail strong{font-size:.88rem}
-}
-@media(hover:none){
- .glass:hover,.project:hover,.course:hover,.contact-tile:hover,.btn:hover{
-  transform:none;box-shadow:var(--shadow-card)
- }
- .glass:after{display:none}
-}
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.8 "DM Sans", sans-serif;
+      overflow-x: hidden
+    }
+
+    html[lang=fa] body {
+      font-family: "Vazirmatn", sans-serif
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    button {
+      font: inherit;
+      color: inherit;
+      cursor: pointer
+    }
+
+    .wrap {
+      width: min(1160px, calc(100% - 44px));
+      margin: auto
+    }
+
+    #progress {
+      position: fixed;
+      z-index: 30;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0;
+      background: linear-gradient(90deg, var(--accent), var(--cyan), var(--pink));
+      box-shadow: 0 0 15px var(--cyan)
+    }
+
+    .ambient {
+      position: fixed;
+      inset: 0;
+      z-index: -2;
+      pointer-events: none;
+      overflow: hidden
+    }
+
+    .orb {
+      position: absolute;
+      width: 480px;
+      height: 480px;
+      border-radius: 50%;
+      filter: blur(100px);
+      opacity: .17;
+      animation: drift 18s ease-in-out infinite alternate
+    }
+
+    .orb.one {
+      background: #615cff;
+      top: -210px;
+      left: -150px
+    }
+
+    .orb.two {
+      background: #00c7a6;
+      right: -190px;
+      top: 35%;
+      animation-delay: -6s
+    }
+
+    .orb.three {
+      background: #b24bff;
+      bottom: -300px;
+      left: 35%;
+      animation-delay: -10s
+    }
+
+    @keyframes drift {
+      to {
+        transform: translate(100px, 80px) scale(1.2)
+      }
+    }
+
+    .top {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--bg) 78%, transparent);
+      backdrop-filter: blur(22px);
+      border-bottom: 1px solid var(--line)
+    }
+
+    .nav {
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px
+    }
+
+    .logo {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -.08em
+    }
+
+    .logo b {
+      color: var(--cyan)
+    }
+
+    .links,
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 22px
+    }
+
+    .links {
+      font-size: .9rem;
+      color: var(--muted)
+    }
+
+    .links a {
+      transition: color .25s
+    }
+
+    .links a:hover,
+    .links a.active {
+      color: var(--cyan)
+    }
+
+    .actions {
+      gap: 9px
+    }
+
+    .iconbtn {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      border-radius: 12px;
+      padding: 8px 12px;
+      transition: .25s
+    }
+
+    .iconbtn:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px)
+    }
+
+    .menu {
+      display: none
+    }
+
+    .hero {
+      min-height: calc(100svh - 76px);
+      display: grid;
+      grid-template-columns: 1.12fr .88fr;
+      align-items: center;
+      gap: 7%;
+      padding: 80px 0 95px;
+      position: relative
+    }
+
+    .hero-copy {
+      position: relative;
+      z-index: 1
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      padding: 7px 13px;
+      border-radius: 99px;
+      color: var(--muted);
+      font-size: .82rem;
+      box-shadow: 0 8px 35px #0002
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cyan);
+      box-shadow: 0 0 0 5px color-mix(in srgb, var(--cyan) 17%, transparent);
+      animation: pulse 2s infinite
+    }
+
+    @keyframes pulse {
+      50% {
+        box-shadow: 0 0 0 9px transparent
+      }
+    }
+
+    .kicker {
+      margin: 25px 0 8px;
+      color: var(--cyan);
+      font-size: .78rem;
+      font-weight: 700;
+      letter-spacing: .18em
+    }
+
+    html[dir=rtl] .kicker {
+      letter-spacing: 0
+    }
+
+    h1 {
+      font-size: clamp(3rem, 7vw, 6.1rem);
+      line-height: 1.04;
+      letter-spacing: -.075em;
+      margin: 12px 0 20px;
+      font-weight: 800
+    }
+
+    html[dir=rtl] h1,
+    html[dir=rtl] h2 {
+      letter-spacing: 0;
+      line-height: 1.35
+    }
+
+    .gradient {
+      background: linear-gradient(100deg, var(--accent), var(--cyan) 65%, var(--pink));
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent
+    }
+
+    .lead {
+      max-width: 660px;
+      color: var(--muted);
+      font-size: 1.08rem;
+      line-height: 2
+    }
+
+    .cta {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin: 29px 0 22px
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 18px;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      background: var(--panel);
+      font-weight: 700;
+      transition: transform .25s, border-color .25s, box-shadow .25s
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+      box-shadow: 0 12px 35px #0003
+    }
+
+    .btn.primary {
+      border: 0;
+      color: #08101b;
+      background: linear-gradient(110deg, var(--cyan), #a1f4df);
+      box-shadow: 0 8px 30px #62e8d133
+    }
+
+    .social {
+      display: flex;
+      gap: 20px;
+      color: var(--muted);
+      font-size: .9rem
+    }
+
+    .social a {
+      transition: color .2s
+    }
+
+    .social a:hover {
+      color: var(--cyan)
+    }
+
+    .visual {
+      position: relative;
+      max-width: 440px;
+      margin-inline: auto;
+      width: 100%;
+      animation: float 7s ease-in-out infinite
+    }
+
+    @keyframes float {
+      50% {
+        transform: translateY(-13px)
+      }
+    }
+
+    .visual:before,
+    .visual:after {
+      display: none
+    }
+
+    .portrait {
+      padding: 9px;
+      border: 1px solid var(--line);
+      border-radius: 24px;
+      background: var(--panel);
+      box-shadow: var(--shadow);
+      transform: none;
+      overflow: hidden
+    }
+
+    .portrait img {
+      display: block;
+      width: 100%;
+      height: 440px;
+      object-fit: cover;
+      object-position: 70% 32%;
+      border-radius: 16px;
+      filter: none
+    }
+
+    .portrait-meta {
+      display: none
+    }
+
+    .mini-tag {
+      display: none
+    }
+
+    .section {
+      padding: 105px 0;
+      border-top: 1px solid var(--line);
+      position: relative
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 25px;
+      margin-bottom: 32px
+    }
+
+    .num {
+      color: var(--cyan);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .16em;
+      display: inline-flex;
+      align-items: center;
+      gap: .45em;
+      direction: ltr;
+      unicode-bidi: isolate
+    }
+
+    html[dir=rtl] .num span {
+      direction: rtl;
+      letter-spacing: 0
+    }
+
+    .section h2 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.2;
+      letter-spacing: -.055em;
+      margin: 8px 0
+    }
+
+    .section-intro {
+      max-width: 450px;
+      color: var(--muted);
+      margin: 0
+    }
+
+    .glass {
+      background: linear-gradient(145deg, color-mix(in srgb, var(--panel) 92%, var(--accent)), var(--panel));
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      box-shadow: 0 16px 55px #0002;
+      transition: transform .3s, border-color .3s
+    }
+
+    .glass:hover {
+      transform: translateY(-5px);
+      border-color: color-mix(in srgb, var(--cyan) 45%, var(--line))
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 16px
+    }
+
+    .about-copy {
+      padding: 30px;
+      color: var(--muted);
+      font-size: 1.02rem
+    }
+
+    .facts {
+      padding: 18px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px
+    }
+
+    .fact {
+      background: var(--panel2);
+      padding: 17px;
+      border-radius: 15px;
+      min-height: 76px;
+      display: flex;
+      align-items: center
+    }
+
+    .fact strong {
+      font-size: 1rem;
+      line-height: 1.6
+    }
+
+    .edu-card {
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 24px;
+      align-items: start
+    }
+
+    .edu-mark {
+      width: 84px;
+      height: 84px;
+      border-radius: 22px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(140deg, var(--accent), var(--pink));
+      color: white;
+      font-size: 1.8rem;
+      font-weight: 800;
+      box-shadow: 0 10px 35px #8d9bff44
+    }
+
+    .edu-card h3 {
+      margin: 0 0 5px;
+      font-size: 1.2rem
+    }
+
+    .edu-card p {
+      color: var(--muted);
+      margin: 12px 0 0
+    }
+
+    .edu-school {
+      color: var(--cyan);
+      font-weight: 600
+    }
+
+    .courses {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px
+    }
+
+    .course {
+      padding: 25px;
+      position: relative;
+      overflow: hidden;
+      min-height: 210px
+    }
+
+    .course-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 18px
+    }
+
+    .course-tag {
+      font-size: .76rem;
+      color: var(--cyan);
+      font-weight: 700
+    }
+
+    .course-icon {
+      width: 43px;
+      height: 43px;
+      border-radius: 14px;
+      display: grid;
+      place-items: center;
+      background: var(--panel2);
+      color: var(--cyan);
+      font-size: 1.15rem
+    }
+
+    .course h3 {
+      margin: 0 0 8px;
+      font-size: 1.12rem
+    }
+
+    .course p {
+      color: var(--muted);
+      font-size: .9rem;
+      margin: 0 0 18px
+    }
+
+    .course-link {
+      display: inline-flex;
+      color: var(--cyan);
+      font-size: .86rem;
+      font-weight: 700
+    }
+
+    .course-note {
+      margin-top: 17px;
+      color: var(--muted);
+      font-size: .82rem
+    }
+
+    .chips {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap
+    }
+
+    .chip {
+      font-size: .79rem;
+      color: var(--muted);
+      background: var(--panel2);
+      border: 1px solid var(--line);
+      border-radius: 9px;
+      padding: 5px 10px;
+      transition: .2s
+    }
+
+    .chip:hover {
+      color: var(--cyan);
+      border-color: var(--cyan);
+      transform: translateY(-2px)
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px
+    }
+
+    .project {
+      padding: 25px;
+      position: relative;
+      overflow: hidden;
+      min-height: 230px
+    }
+
+    .project:before {
+      content: "";
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: var(--accent);
+      filter: blur(85px);
+      opacity: .12;
+      right: -60px;
+      top: -70px;
+      transition: opacity .3s
+    }
+
+    .project:hover:before {
+      opacity: .35
+    }
+
+    .project-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 20px
+    }
+
+    .project-no {
+      color: var(--cyan);
+      font-size: .78rem;
+      font-weight: 800
+    }
+
+    .project-arrow {
+      width: 36px;
+      height: 36px;
+      border: 1px solid var(--line);
+      border-radius: 11px;
+      display: grid;
+      place-items: center;
+      color: var(--cyan);
+      transition: .25s
+    }
+
+    .project:hover .project-arrow {
+      transform: translate(3px, -3px);
+      background: var(--panel2)
+    }
+
+    html[dir=rtl] .project:hover .project-arrow {
+      transform: translate(-3px, -3px)
+    }
+
+    .project h3 {
+      margin: 0 0 8px;
+      font-size: 1.15rem
+    }
+
+    .project p {
+      color: var(--muted);
+      font-size: .92rem;
+      margin: 0 0 18px
+    }
+
+    .repo {
+      display: inline-flex;
+      color: var(--cyan);
+      font-size: .86rem;
+      font-weight: 700;
+      margin-top: 17px
+    }
+
+    .contact-heading {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 34px
+    }
+
+    .contact-heading h2 {
+      font-size: clamp(2.2rem, 5vw, 4rem);
+      margin: 12px 0;
+      background: linear-gradient(100deg, var(--accent), var(--cyan), var(--pink));
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent
+    }
+
+    .contact-heading p {
+      color: var(--muted);
+      font-size: 1.02rem
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px
+    }
+
+    .contact-tile {
+      padding: 22px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      min-width: 0
+    }
+
+    .contact-symbol {
+      width: 52px;
+      height: 52px;
+      flex: 0 0 52px;
+      border-radius: 16px;
+      display: grid;
+      place-items: center;
+      background: var(--panel2);
+      color: var(--cyan);
+      font-size: 1.25rem;
+      font-weight: 800
+    }
+
+    .contact-detail {
+      display: flex;
+      flex-direction: column;
+      min-width: 0
+    }
+
+    .contact-detail small {
+      color: var(--muted);
+      font-size: .7rem;
+      letter-spacing: .13em
+    }
+
+    .contact-detail strong {
+      font-size: .94rem;
+      overflow-wrap: anywhere
+    }
+
+    .contact-arrow {
+      margin-inline-start: auto;
+      color: var(--cyan);
+      font-size: 1.25rem;
+      transition: transform .25s
+    }
+
+    .contact-tile:hover .contact-arrow {
+      transform: translate(4px, -4px)
+    }
+
+    html[dir=rtl] .contact-tile:hover .contact-arrow {
+      transform: translate(-4px, -4px)
+    }
+
+    .footer {
+      padding: 28px 0 35px;
+      display: flex;
+      justify-content: space-between;
+      gap: 15px;
+      color: var(--muted);
+      font-size: .83rem
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity .75s ease, transform .75s cubic-bezier(.2, .7, .2, 1)
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0)
+    }
+
+    .delay1 {
+      transition-delay: .1s
+    }
+
+    .delay2 {
+      transition-delay: .2s
+    }
+
+    .delay3 {
+      transition-delay: .3s
+    }
+
+    @media(max-width:850px) {
+      .hero {
+        grid-template-columns: 1fr;
+        gap: 60px;
+        padding: 70px 0
+      }
+
+      .hero-copy {
+        max-width: 720px
+      }
+
+      .visual {
+        max-width: 390px
+      }
+
+      .portrait img {
+        height: 390px
+      }
+
+      .courses {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .about-grid {
+        grid-template-columns: 1fr
+      }
+
+      .section {
+        padding: 80px 0
+      }
+    }
+
+    @media(max-width:650px) {
+      .wrap {
+        width: min(100% - 30px, 560px)
+      }
+
+      .nav {
+        height: 68px
+      }
+
+      .links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 15px;
+        right: 15px;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        padding: 18px;
+        border-radius: 16px;
+        box-shadow: var(--shadow);
+        flex-direction: column;
+        gap: 14px
+      }
+
+      .links.open {
+        display: flex
+      }
+
+      .menu {
+        display: inline-flex
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 62px 0 75px
+      }
+
+      .portrait img {
+        height: 350px
+      }
+
+      .section {
+        padding: 68px 0
+      }
+
+      .section-head {
+        display: block
+      }
+
+      .section-intro {
+        margin-top: 12px
+      }
+
+      .courses,
+      .projects {
+        grid-template-columns: 1fr
+      }
+
+      .facts {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .edu-card {
+        grid-template-columns: 1fr
+      }
+
+      .edu-mark {
+        width: 65px;
+        height: 65px
+      }
+
+      .contact-grid {
+        grid-template-columns: 1fr
+      }
+
+      .contact-tile {
+        padding: 18px
+      }
+
+      .footer {
+        display: block
+      }
+
+      .footer span {
+        display: block;
+        margin: 5px 0
+      }
+
+      h1 {
+        font-size: clamp(2.8rem, 14vw, 4.4rem)
+      }
+    }
+
+    @media(max-width:380px) {
+      .facts {
+        grid-template-columns: 1fr
+      }
+
+      .actions {
+        gap: 5px
+      }
+
+      .iconbtn {
+        padding: 7px 9px
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      *,
+      *:before,
+      *:after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: none
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 14mm 15mm
+      }
+
+      :root {
+        color-scheme: light;
+        --bg: #fff;
+        --panel: #fff;
+        --panel2: #f3f5f9;
+        --text: #172033;
+        --muted: #4d5870;
+        --line: #dce2ec;
+        --accent: #4258c9;
+        --cyan: #087d70;
+        --pink: #9250b5;
+        --shadow: none
+      }
+
+      html,
+      body {
+        background: #fff !important;
+        color: #172033 !important;
+        font-size: 10pt;
+        line-height: 1.55;
+        overflow: visible !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact
+      }
+
+      body {
+        font-family: "DM Sans", "Vazirmatn", sans-serif
+      }
+
+      html[lang=fa] body {
+        font-family: "Vazirmatn", "DM Sans", sans-serif
+      }
+
+      * {
+        animation: none !important;
+        transition: none !important;
+        text-shadow: none !important;
+        box-shadow: none !important
+      }
+
+      .top,
+      #progress,
+      .ambient,
+      .cta,
+      .social,
+      .menu,
+      .iconbtn {
+        display: none !important
+      }
+
+      .wrap {
+        width: 100% !important;
+        max-width: none !important;
+        margin: 0 !important
+      }
+
+      main {
+        display: block
+      }
+
+      .hero {
+        min-height: 0 !important;
+        height: auto !important;
+        grid-template-columns: minmax(0, 1.35fr) minmax(38mm, .65fr) !important;
+        gap: 9mm !important;
+        padding: 0 0 8mm !important;
+        align-items: center
+      }
+
+      .hero-copy {
+        max-width: none !important
+      }
+
+      .pill {
+        background: #f4f6fa !important;
+        border: 1px solid #dce2ec !important;
+        color: #34405a !important;
+        padding: 4px 8px !important;
+        font-size: 8pt
+      }
+
+      .kicker {
+        margin: 5mm 0 2mm !important;
+        font-size: 8pt !important
+      }
+
+      h1 {
+        font-size: 30pt !important;
+        line-height: 1.12 !important;
+        letter-spacing: 0 !important;
+        margin: 2mm 0 4mm !important;
+        overflow-wrap: anywhere
+      }
+
+      html[dir=rtl] h1 {
+        font-size: 26pt !important;
+        line-height: 1.4 !important
+      }
+
+      .gradient {
+        background: none !important;
+        color: #354dbb !important;
+        -webkit-text-fill-color: #354dbb !important
+      }
+
+      .gradient:after {
+        display: none !important
+      }
+
+      .lead {
+        font-size: 10pt !important;
+        line-height: 1.7 !important;
+        color: #4d5870 !important
+      }
+
+      .visual {
+        width: 100% !important;
+        max-width: 48mm !important;
+        margin: 0 auto !important;
+        transform: none !important
+      }
+
+      .portrait {
+        padding: 2mm !important;
+        border: 1px solid #dce2ec !important;
+        border-radius: 4mm !important
+      }
+
+      .portrait img {
+        width: 100% !important;
+        height: 48mm !important;
+        object-fit: cover !important;
+        border-radius: 2mm !important
+      }
+
+      .section {
+        padding: 7mm 0 !important;
+        border-top: 1px solid #dce2ec !important;
+        break-inside: auto !important;
+        page-break-inside: auto !important
+      }
+
+      .section-head {
+        margin-bottom: 4mm !important;
+        break-after: avoid !important;
+        page-break-after: avoid !important
+      }
+
+      .section h2 {
+        font-size: 19pt !important;
+        line-height: 1.3 !important;
+        margin: 1mm 0 !important
+      }
+
+      .section-intro {
+        font-size: 9pt !important;
+        color: #4d5870 !important
+      }
+
+      .num {
+        font-size: 8pt !important;
+        color: #087d70 !important
+      }
+
+      .glass {
+        background: #fff !important;
+        border: 1px solid #dce2ec !important;
+        border-radius: 3mm !important;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important
+      }
+
+      .glass:hover,
+      .project:hover,
+      .course:hover,
+      .contact-tile:hover {
+        transform: none !important
+      }
+
+      .about-grid {
+        grid-template-columns: 1.15fr .85fr !important;
+        gap: 3mm !important
+      }
+
+      .about-copy {
+        padding: 5mm !important;
+        font-size: 9.5pt !important
+      }
+
+      .facts {
+        padding: 3mm !important;
+        gap: 2mm !important
+      }
+
+      .fact {
+        min-height: 0 !important;
+        padding: 3mm !important;
+        background: #f5f7fb !important
+      }
+
+      .fact strong {
+        font-size: 9pt !important
+      }
+
+      .edu-card {
+        grid-template-columns: 18mm 1fr !important;
+        gap: 5mm !important;
+        padding: 5mm !important
+      }
+
+      .edu-mark {
+        width: 15mm !important;
+        height: 15mm !important;
+        border-radius: 3mm !important;
+        font-size: 16pt !important
+      }
+
+      .edu-card h3 {
+        font-size: 11pt !important
+      }
+
+      .edu-card p {
+        font-size: 9pt !important
+      }
+
+      .grades-wrap {
+        margin-top: 5mm !important;
+        break-inside: avoid !important;
+        page-break-inside: avoid !important
+      }
+
+      .grades-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 2mm !important
+      }
+
+      .grade {
+        padding: 2.5mm 3mm !important
+      }
+
+      .grade span {
+        font-size: 8.5pt !important
+      }
+
+      .grade strong {
+        font-size: 10pt !important
+      }
+
+      .courses,
+      .projects {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 3mm !important
+      }
+
+      .course,
+      .project {
+        min-height: 0 !important;
+        padding: 4mm !important
+      }
+
+      .course-top,
+      .project-head {
+        margin-bottom: 3mm !important
+      }
+
+      .course h3,
+      .project h3 {
+        font-size: 10.5pt !important
+      }
+
+      .course p,
+      .project p {
+        font-size: 8.5pt !important;
+        line-height: 1.55 !important;
+        margin-bottom: 2mm !important
+      }
+
+      .course-note {
+        font-size: 8pt !important;
+        margin-top: 3mm !important
+      }
+
+      .chip {
+        font-size: 7.5pt !important;
+        padding: 1mm 2mm !important
+      }
+
+      .repo,
+      .course-link {
+        font-size: 8pt !important
+      }
+
+      .contact-heading {
+        text-align: inherit !important;
+        margin-bottom: 4mm !important
+      }
+
+      .contact-heading h2 {
+        background: none !important;
+        color: #354dbb !important;
+        -webkit-text-fill-color: #354dbb !important;
+        font-size: 22pt !important
+      }
+
+      .contact-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 3mm !important
+      }
+
+      .contact-tile {
+        padding: 4mm !important;
+        gap: 3mm !important
+      }
+
+      .contact-symbol {
+        width: 10mm !important;
+        height: 10mm !important;
+        flex-basis: 10mm !important;
+        font-size: 10pt !important
+      }
+
+      .contact-detail small {
+        font-size: 7pt !important
+      }
+
+      .contact-detail strong {
+        font-size: 8.5pt !important
+      }
+
+      .footer {
+        padding: 5mm 0 0 !important;
+        border-top: 1px solid #dce2ec !important;
+        font-size: 8pt !important;
+        color: #4d5870 !important
+      }
+
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important
+      }
+
+      a {
+        color: inherit !important;
+        text-decoration: none !important
+      }
+
+      a[href^="mailto:"] {
+        overflow-wrap: anywhere
+      }
+    }
+
+    .hero {
+      min-height: 0;
+      padding: 20px 0
+    }
+
+    .visual {
+      max-width: 250px
+    }
+
+    .portrait img {
+      height: 230px
+    }
+
+    .section {
+      padding: 25px 0
+    }
+
+    .reveal {
+      opacity: 1;
+      transform: none
+    }
+    }
+
+    /* richer motion + animated color atmosphere */
+    .ambient:after {
+      content: "";
+      position: absolute;
+      inset: -25%;
+      background: conic-gradient(from 0deg at 50% 50%, transparent 0 18%, color-mix(in srgb, var(--accent) 10%, transparent) 25%, transparent 36%, color-mix(in srgb, var(--cyan) 9%, transparent) 54%, transparent 68%, color-mix(in srgb, var(--pink) 9%, transparent) 82%, transparent);
+      filter: blur(75px);
+      opacity: .75;
+      animation: auroraSpin 42s linear infinite;
+      transform-origin: center
+    }
+
+    @keyframes auroraSpin {
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    .orb {
+      opacity: .23;
+      mix-blend-mode: screen;
+      will-change: transform
+    }
+
+    .orb.one {
+      animation: driftA 17s ease-in-out infinite alternate
+    }
+
+    .orb.two {
+      animation: driftB 22s ease-in-out infinite alternate
+    }
+
+    .orb.three {
+      animation: driftC 19s ease-in-out infinite alternate
+    }
+
+    @keyframes driftA {
+      0% {
+        transform: translate(-25px, -10px) scale(.9)
+      }
+
+      100% {
+        transform: translate(125px, 110px) scale(1.25)
+      }
+    }
+
+    @keyframes driftB {
+      0% {
+        transform: translate(20px, -35px) scale(1)
+      }
+
+      100% {
+        transform: translate(-120px, 90px) scale(1.3)
+      }
+    }
+
+    @keyframes driftC {
+      0% {
+        transform: translate(-50px, 30px) scale(1.1)
+      }
+
+      100% {
+        transform: translate(90px, -95px) scale(.85)
+      }
+    }
+
+    .hero:after {
+      content: "";
+      position: absolute;
+      width: 420px;
+      height: 420px;
+      right: 4%;
+      top: 12%;
+      border-radius: 50%;
+      border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
+      box-shadow: 0 0 90px color-mix(in srgb, var(--accent) 12%, transparent), inset 0 0 80px color-mix(in srgb, var(--cyan) 8%, transparent);
+      animation: ringBreath 8s ease-in-out infinite;
+      pointer-events: none
+    }
+
+    @keyframes ringBreath {
+
+      0%,
+      100% {
+        transform: scale(.92) rotate(0);
+        opacity: .35
+      }
+
+      50% {
+        transform: scale(1.08) rotate(18deg);
+        opacity: .8
+      }
+    }
+
+    .pill {
+      animation: softGlow 5s ease-in-out infinite
+    }
+
+    @keyframes softGlow {
+
+      0%,
+      100% {
+        box-shadow: 0 8px 35px #0002, 0 0 0 transparent
+      }
+
+      50% {
+        box-shadow: 0 8px 35px #0002, 0 0 26px color-mix(in srgb, var(--cyan) 14%, transparent)
+      }
+    }
+
+    .btn.primary {
+      background-size: 180% 180%;
+      animation: buttonFlow 6s ease infinite
+    }
+
+    @keyframes buttonFlow {
+
+      0%,
+      100% {
+        background-position: 0% 50%
+      }
+
+      50% {
+        background-position: 100% 50%
+      }
+    }
+
+    .glass {
+      position: relative;
+      isolation: isolate
+    }
+
+    .glass:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: inherit;
+      background: linear-gradient(115deg, transparent 15%, color-mix(in srgb, var(--cyan) 8%, transparent) 48%, transparent 78%);
+      opacity: 0;
+      transform: translateX(-35%);
+      transition: opacity .45s, transform .7s;
+      pointer-events: none;
+      z-index: -1
+    }
+
+    .glass:hover:after {
+      opacity: 1;
+      transform: translateX(15%)
+    }
+
+    .project,
+    .course,
+    .contact-tile {
+      will-change: transform
+    }
+
+    .project:hover,
+    .course:hover,
+    .contact-tile:hover {
+      transform: translateY(-8px) scale(1.012);
+      box-shadow: 0 24px 65px #0003
+    }
+
+    .contact-symbol {
+      transition: transform .35s cubic-bezier(.2, .8, .2, 1), background .35s
+    }
+
+    .contact-tile:hover .contact-symbol {
+      transform: rotate(-8deg) scale(1.1);
+      background: color-mix(in srgb, var(--cyan) 15%, var(--panel2))
+    }
+
+    .portrait {
+      position: relative;
+      animation: portraitPulse 9s ease-in-out infinite
+    }
+
+    @keyframes portraitPulse {
+
+      0%,
+      100% {
+        box-shadow: var(--shadow)
+      }
+
+      50% {
+        box-shadow: 0 25px 90px color-mix(in srgb, var(--accent) 20%, transparent)
+      }
+    }
+
+    .section-head .num {
+      display: inline-block;
+      animation: numFloat 5s ease-in-out infinite
+    }
+
+    @keyframes numFloat {
+
+      0%,
+      100% {
+        transform: translateY(0)
+      }
+
+      50% {
+        transform: translateY(-4px)
+      }
+    }
+
+    @media(max-width:850px) {
+      .hero:after {
+        width: 280px;
+        height: 280px;
+        right: 0;
+        top: 35%;
+        opacity: .55
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      .ambient:after,
+      .orb,
+      .hero:after,
+      .pill,
+      .btn.primary,
+      .portrait,
+      .section-head .num {
+        animation: none !important
+      }
+    }
+
+    .grades-wrap {
+      margin-top: 24px
+    }
+
+    .grades-heading {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 0 0 14px
+    }
+
+    .grades-heading h3 {
+      margin: 0;
+      font-size: 1.15rem
+    }
+
+    .grades-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px
+    }
+
+    .grade {
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px
+    }
+
+    .grade span {
+      color: var(--muted);
+      font-size: .92rem
+    }
+
+    .grade strong {
+      color: var(--cyan);
+      font-size: 1.25rem;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap
+    }
+
+    @media(max-width:650px) {
+      .grades-grid {
+        grid-template-columns: 1fr
+      }
+
+      .grade {
+        padding: 16px
+      }
+    }
+
+    /* Responsive, theme and RTL stability fixes */
+    :root {
+      --shadow-soft: 0 8px 28px #00000014;
+      --shadow-card: 0 14px 42px #00000020;
+      --shadow-hover: 0 20px 48px #00000026;
+    }
+
+    [data-theme="light"] {
+      --shadow-soft: 0 8px 26px #24365b0d;
+      --shadow-card: 0 14px 38px #24365b12;
+      --shadow-hover: 0 18px 42px #24365b18;
+    }
+
+    .pill {
+      box-shadow: var(--shadow-soft)
+    }
+
+    .glass {
+      box-shadow: var(--shadow-card)
+    }
+
+    .btn:hover {
+      box-shadow: var(--shadow-soft)
+    }
+
+    .project:hover,
+    .course:hover,
+    .contact-tile:hover {
+      box-shadow: var(--shadow-hover)
+    }
+
+    .orb {
+      mix-blend-mode: normal
+    }
+
+    [data-theme="light"] .orb {
+      opacity: .10
+    }
+
+    [data-theme="light"] .ambient:after {
+      opacity: .28
+    }
+
+    html[dir="rtl"] .links {
+      text-align: right
+    }
+
+    html[dir="rtl"] .nav {
+      direction: rtl
+    }
+
+    html[dir="rtl"] .actions {
+      direction: ltr
+    }
+
+    html[dir="rtl"] .section-head,
+    html[dir="rtl"] .grades-heading,
+    html[dir="rtl"] .grade,
+    html[dir="rtl"] .edu-card,
+    html[dir="rtl"] .contact-tile {
+      direction: rtl
+    }
+
+    html[dir="rtl"] .social,
+    html[dir="rtl"] .cta {
+      direction: rtl
+    }
+
+    @media(max-width:650px) {
+      .hero:after {
+        display: none
+      }
+
+      .ambient:after {
+        display: none
+      }
+
+      .orb {
+        filter: blur(115px);
+        opacity: .11;
+        animation: none !important
+      }
+
+      [data-theme="light"] .orb {
+        opacity: .07
+      }
+
+      .visual {
+        animation: none
+      }
+
+      .portrait {
+        animation: none;
+        box-shadow: var(--shadow-card)
+      }
+
+      .glass:hover,
+      .project:hover,
+      .course:hover,
+      .contact-tile:hover {
+        transform: none;
+        box-shadow: var(--shadow-card)
+      }
+
+      .glass:after {
+        display: none
+      }
+
+      .links {
+        align-items: stretch
+      }
+
+      .links a {
+        width: 100%;
+        padding: 5px 8px
+      }
+
+      .hero {
+        gap: 38px
+      }
+
+      .portrait img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1/1;
+        object-fit: cover
+      }
+
+      .section-head {
+        gap: 12px
+      }
+
+      .contact-detail strong {
+        font-size: .88rem
+      }
+    }
+
+    @media(hover:none) {
+
+      .glass:hover,
+      .project:hover,
+      .course:hover,
+      .contact-tile:hover,
+      .btn:hover {
+        transform: none;
+        box-shadow: var(--shadow-card)
+      }
+
+      .glass:after {
+        display: none
+      }
+    }
 
 
-/* ===== CONCEPT C: ASYMMETRIC EDITORIAL LAYOUT — original palette preserved ===== */
-html{scroll-padding-top:100px}
-body{background-image:none}
-.top{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(20px);border-bottom:1px solid var(--line)}
-.nav{height:86px}
-.logo{font-size:1.55rem;font-weight:900;letter-spacing:-.1em}
-.links{gap:clamp(12px,2.1vw,28px);font-size:.78rem;font-weight:800;letter-spacing:.08em}
-html[dir=rtl] .links{letter-spacing:0}
-.links a{padding:9px 0;position:relative}
-.links a:after{content:"";position:absolute;left:0;right:100%;bottom:0;height:2px;background:var(--cyan);transition:right .25s}
-.links a:hover:after,.links a.active:after{right:0}
-.iconbtn{border-radius:12px;background:var(--panel);border:1px solid var(--line);min-width:42px}
-.hero{
- min-height:calc(100svh - 86px);grid-template-columns:minmax(0,1.05fr) minmax(300px,.75fr);
- gap:clamp(35px,7vw,100px);padding:clamp(70px,9vh,115px) 0 110px;align-items:center
-}
-.hero-copy{max-width:760px}
-.pill{border-radius:7px;box-shadow:none;padding:8px 13px;font-size:.78rem}
-.kicker{margin:34px 0 12px;font-size:.72rem;letter-spacing:.24em}
-html[dir=rtl] .kicker{letter-spacing:0}
-h1{font-size:clamp(4.4rem,9vw,8.8rem);line-height:.9;letter-spacing:-.1em;margin:15px 0 30px;font-weight:800}
-html[dir=rtl] h1{font-size:clamp(3.2rem,7.5vw,6.6rem);line-height:1.3;letter-spacing:0}
-.gradient{background:none;color:var(--accent);-webkit-text-fill-color:var(--accent);position:relative}
-.gradient:after{content:"";display:block;width:58%;height:5px;margin-top:12px;background:linear-gradient(90deg,var(--accent),var(--cyan),transparent)}
-.lead{max-width:590px;font-size:clamp(1rem,1.25vw,1.13rem);line-height:2;color:var(--muted)}
-.cta{gap:12px;margin:34px 0 24px}
-.btn{border-radius:9px;padding:13px 20px;font-size:.84rem;font-weight:800}
-.btn.primary{box-shadow:0 10px 28px color-mix(in srgb,var(--accent) 25%,transparent)}
-.btn:hover{transform:translateY(-3px)}
-.social{gap:25px;font-size:.8rem;font-weight:800}
-.social a{border-bottom:1px solid var(--cyan);padding-bottom:4px}
-.visual{max-width:470px;justify-self:end;position:relative}
-.visual:before{width:90%;height:108%;border:1px solid var(--cyan);border-radius:4px;transform:translate(-50%,-50%) rotate(7deg);box-shadow:none;animation:none;opacity:.7}
-.visual:after{width:75%;height:75%;background:var(--accent);filter:blur(95px);opacity:.16;animation:none}
-.portrait{padding:0;border:1px solid var(--line);border-radius:4px;background:var(--panel);box-shadow:18px 18px 0 color-mix(in srgb,var(--accent) 24%,transparent);overflow:hidden;animation:none;transform:none}
-.portrait img{height:clamp(400px,48vw,590px);border-radius:0;object-fit:cover;object-position:70% 30%}
-.portrait-meta{display:none}.mini-tag{display:none}
-.section{padding:clamp(75px,9vw,120px) 0;border-top:1px solid var(--line)}
-.section>.wrap{display:grid;grid-template-columns:minmax(180px,.36fr) minmax(0,1fr);column-gap:clamp(30px,6vw,88px);align-items:start}
-.section-head{grid-column:1;display:block;position:sticky;top:115px;margin:0;align-self:start}
-.section-head>div{max-width:300px}
-.num{font-size:.72rem;letter-spacing:.18em;font-weight:800}
-.section h2{font-size:clamp(2.2rem,3.8vw,3.6rem);line-height:1.15;letter-spacing:-.065em;margin:14px 0}
-html[dir=rtl] .section h2{font-size:clamp(1.9rem,3.3vw,3rem);line-height:1.4;letter-spacing:0}
-.section-intro{font-size:.9rem;line-height:1.9}
-.section>.wrap>:not(.section-head){grid-column:2;min-width:0}
-.glass{border-radius:14px;box-shadow:0 12px 40px #00000014;transition:transform .28s,border-color .28s,box-shadow .28s}
-.glass:hover{transform:translateY(-4px);box-shadow:0 18px 45px #00000020}
-.about-grid{grid-template-columns:1fr;gap:14px}
-.about-copy{padding:clamp(24px,3vw,38px);font-size:1rem;line-height:2.1}
-.facts{grid-template-columns:repeat(3,minmax(0,1fr));padding:0;gap:10px}
-.fact{border-radius:10px;padding:15px;min-height:110px;align-items:flex-end}
-.fact strong{font-size:.9rem;line-height:1.65}
-.edu-card{padding:clamp(22px,3vw,34px);grid-template-columns:82px 1fr;gap:22px;border-radius:14px}
-.edu-mark{width:72px;height:72px;border-radius:20px}
-.edu-card h3{font-size:1.2rem}
-.grades-wrap{margin-top:32px}
-.grades-heading{margin-bottom:15px}
-.grades-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.grade{border-radius:10px;padding:16px;min-height:92px;box-shadow:none}
-.grade strong{font-size:1.25rem}
-.courses{grid-template-columns:1fr;gap:12px}
-.course{
- min-height:230px;padding:20px 24px;display:grid;grid-template-columns:125px minmax(0,1fr) auto;
- grid-template-rows:auto auto;column-gap:18px;align-items:center;border-radius:12px
-}
-.course-top{grid-column:1;grid-row:1/3;display:flex;flex-direction:column;align-items:flex-start;gap:10px;margin:0}
-.course-icon{width:48px;height:48px;border-radius:13px}
-.course h3{grid-column:2;grid-row:1;margin:0 0 5px;font-size:1.08rem}
-.course p{grid-column:2;grid-row:2;margin:0;font-size:.86rem}
-.course-link{grid-column:3;grid-row:1/3;white-space:nowrap;font-size:.8rem}
-.course-note{grid-column:2/4}
-.projects{grid-template-columns:1fr;gap:12px}
-.project{min-height:0;padding:23px 26px;display:grid;grid-template-columns:140px minmax(0,1fr);column-gap:22px;border-radius:12px}
-.project-head{grid-column:1;grid-row:1/4;display:flex;flex-direction:column;align-items:flex-start;gap:15px;margin:0}
-.project-no{font-size:.72rem}
-.project-arrow{width:44px;height:44px;border-radius:14px}
-.project h3{grid-column:2;grid-row:1;margin:0 0 5px}
-.project p{grid-column:2;grid-row:2;margin:0}
-.project .chips{grid-column:2;grid-row:3;margin-top:13px}
-.project .repo{grid-column:2;grid-row:4;margin-top:13px}
-.contact-heading{grid-column:1;grid-row:1;text-align:start;max-width:320px;margin:0;position:sticky;top:115px}
-.contact-heading h2{font-size:clamp(2.3rem,4vw,3.8rem);line-height:1.18}
-.contact-heading p{font-size:.92rem;line-height:1.9}
-#contact .contact-grid{grid-column:2;grid-row:1;grid-template-columns:1fr;gap:12px}
-.contact-tile{padding:20px 22px;border-radius:12px}
-.contact-symbol{border-radius:13px}
-.footer{padding:28px 0 35px;border-top:1px solid var(--line)}
-@media(max-width:850px){
- .hero{grid-template-columns:1fr .8fr;gap:32px;padding:65px 0 85px}
- .portrait img{height:410px}
- .section>.wrap{grid-template-columns:1fr;gap:26px}
- .section-head{position:static;grid-column:1}
- .section-head>div{max-width:none}
- .section>.wrap>:not(.section-head){grid-column:1}
- .contact-heading{position:static;grid-column:1;grid-row:auto;max-width:none}
- #contact .contact-grid{grid-column:1;grid-row:auto;grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media(max-width:650px){
- .wrap{width:min(100% - 32px,560px)}
- .nav{height:70px}
- .links{top:70px;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);gap:10px}
- .hero{min-height:0;grid-template-columns:1fr;padding:58px 0 72px;gap:45px}
- h1{font-size:clamp(4rem,17vw,6rem);line-height:.94}
- html[dir=rtl] h1{font-size:clamp(3.1rem,13vw,4.5rem);line-height:1.3}
- .kicker{font-size:.66rem;letter-spacing:.12em}
- .lead{font-size:.97rem}
- .visual{max-width:min(78%,340px);justify-self:center}
- .portrait{box-shadow:10px 10px 0 color-mix(in srgb,var(--accent) 24%,transparent)}
- .portrait img{height:auto;aspect-ratio:4/5;object-fit:cover}
- .section{padding:68px 0}
- .section>.wrap{gap:22px}
- .section-head{margin:0}
- .section h2{font-size:2.5rem}
- html[dir=rtl] .section h2{font-size:2.15rem}
- .facts{grid-template-columns:1fr}
- .fact{min-height:70px;align-items:center}
- .edu-card{grid-template-columns:1fr;gap:15px}
- .edu-mark{width:62px;height:62px}
- .grades-grid{grid-template-columns:1fr 1fr}
- .course{grid-template-columns:1fr;grid-template-rows:auto;gap:12px;padding:20px}
- .course-top,.course h3,.course p,.course-link,.course-note{grid-column:1;grid-row:auto}
- .course-top{flex-direction:row;align-items:center}
- .course-link{white-space:normal}
- .project{grid-template-columns:1fr;gap:12px;padding:20px}
- .project-head,.project h3,.project p,.project .chips,.project .repo{grid-column:1;grid-row:auto}
- .project-head{flex-direction:row;align-items:center;margin-bottom:4px}
- #contact .contact-grid{grid-template-columns:1fr}
- .contact-heading h2{font-size:2.55rem}
- .footer{display:block}
- .footer span{display:block;margin:5px 0}
-}
-@media(max-width:380px){.actions{gap:5px}.iconbtn{padding:7px 9px}.grades-grid{grid-template-columns:1fr}}
-@media(hover:none){.glass:hover{transform:none;box-shadow:0 12px 40px #00000014}}
-@media(prefers-reduced-motion:reduce){.glass,.reveal{transition:none!important}}
+    /* ===== CONCEPT C: ASYMMETRIC EDITORIAL LAYOUT — original palette preserved ===== */
+    html {
+      scroll-padding-top: 100px
+    }
+
+    body {
+      background-image: none
+    }
+
+    .top {
+      background: color-mix(in srgb, var(--bg) 88%, transparent);
+      backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--line)
+    }
+
+    .nav {
+      height: 86px
+    }
+
+    .logo {
+      font-size: 1.55rem;
+      font-weight: 900;
+      letter-spacing: -.1em
+    }
+
+    .links {
+      gap: clamp(12px, 2.1vw, 28px);
+      font-size: .78rem;
+      font-weight: 800;
+      letter-spacing: .08em
+    }
+
+    html[dir=rtl] .links {
+      letter-spacing: 0
+    }
+
+    .links a {
+      padding: 9px 0;
+      position: relative
+    }
+
+    .links a:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 100%;
+      bottom: 0;
+      height: 2px;
+      background: var(--cyan);
+      transition: right .25s
+    }
+
+    .links a:hover:after,
+    .links a.active:after {
+      right: 0
+    }
+
+    .iconbtn {
+      border-radius: 12px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      min-width: 42px
+    }
+
+    .hero {
+      min-height: calc(100svh - 86px);
+      grid-template-columns: minmax(0, 1.05fr) minmax(300px, .75fr);
+      gap: clamp(35px, 7vw, 100px);
+      padding: clamp(70px, 9vh, 115px) 0 110px;
+      align-items: center
+    }
+
+    .hero-copy {
+      max-width: 760px
+    }
+
+    .pill {
+      border-radius: 7px;
+      box-shadow: none;
+      padding: 8px 13px;
+      font-size: .78rem
+    }
+
+    .kicker {
+      margin: 34px 0 12px;
+      font-size: .72rem;
+      letter-spacing: .24em
+    }
+
+    html[dir=rtl] .kicker {
+      letter-spacing: 0
+    }
+
+    h1 {
+      font-size: clamp(4.4rem, 9vw, 8.8rem);
+      line-height: .9;
+      letter-spacing: -.1em;
+      margin: 15px 0 30px;
+      font-weight: 800
+    }
+
+    html[dir=rtl] h1 {
+      font-size: clamp(3.2rem, 7.5vw, 6.6rem);
+      line-height: 1.3;
+      letter-spacing: 0
+    }
+
+    .gradient {
+      background: none;
+      color: var(--accent);
+      -webkit-text-fill-color: var(--accent);
+      position: relative
+    }
+
+    .gradient:after {
+      content: "";
+      display: block;
+      width: 58%;
+      height: 5px;
+      margin-top: 12px;
+      background: linear-gradient(90deg, var(--accent), var(--cyan), transparent)
+    }
+
+    .lead {
+      max-width: 590px;
+      font-size: clamp(1rem, 1.25vw, 1.13rem);
+      line-height: 2;
+      color: var(--muted)
+    }
+
+    .cta {
+      gap: 12px;
+      margin: 34px 0 24px
+    }
+
+    .btn {
+      border-radius: 9px;
+      padding: 13px 20px;
+      font-size: .84rem;
+      font-weight: 800
+    }
+
+    .btn.primary {
+      box-shadow: 0 10px 28px color-mix(in srgb, var(--accent) 25%, transparent)
+    }
+
+    .btn:hover {
+      transform: translateY(-3px)
+    }
+
+    .social {
+      gap: 25px;
+      font-size: .8rem;
+      font-weight: 800
+    }
+
+    .social a {
+      border-bottom: 1px solid var(--cyan);
+      padding-bottom: 4px
+    }
+
+    .visual {
+      max-width: 470px;
+      justify-self: end;
+      position: relative
+    }
+
+    .visual:before {
+      width: 90%;
+      height: 108%;
+      border: 1px solid var(--cyan);
+      border-radius: 4px;
+      transform: translate(-50%, -50%) rotate(7deg);
+      box-shadow: none;
+      animation: none;
+      opacity: .7
+    }
+
+    .visual:after {
+      width: 75%;
+      height: 75%;
+      background: var(--accent);
+      filter: blur(95px);
+      opacity: .16;
+      animation: none
+    }
+
+    .portrait {
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 4px;
+      background: var(--panel);
+      box-shadow: 18px 18px 0 color-mix(in srgb, var(--accent) 24%, transparent);
+      overflow: hidden;
+      animation: none;
+      transform: none
+    }
+
+    .portrait img {
+      height: clamp(400px, 48vw, 590px);
+      border-radius: 0;
+      object-fit: cover;
+      object-position: 70% 30%
+    }
+
+    .portrait-meta {
+      display: none
+    }
+
+    .mini-tag {
+      display: none
+    }
+
+    .section {
+      padding: clamp(75px, 9vw, 120px) 0;
+      border-top: 1px solid var(--line)
+    }
+
+    .section>.wrap {
+      display: grid;
+      grid-template-columns: minmax(180px, .36fr) minmax(0, 1fr);
+      column-gap: clamp(30px, 6vw, 88px);
+      align-items: start
+    }
+
+    .section-head {
+      grid-column: 1;
+      display: block;
+      position: sticky;
+      top: 115px;
+      margin: 0;
+      align-self: start
+    }
+
+    .section-head>div {
+      max-width: 300px
+    }
+
+    .num {
+      font-size: .72rem;
+      letter-spacing: .18em;
+      font-weight: 800
+    }
+
+    .section h2 {
+      font-size: clamp(2.2rem, 3.8vw, 3.6rem);
+      line-height: 1.15;
+      letter-spacing: -.065em;
+      margin: 14px 0
+    }
+
+    html[dir=rtl] .section h2 {
+      font-size: clamp(1.9rem, 3.3vw, 3rem);
+      line-height: 1.4;
+      letter-spacing: 0
+    }
+
+    .section-intro {
+      font-size: .9rem;
+      line-height: 1.9
+    }
+
+    .section>.wrap>:not(.section-head) {
+      grid-column: 2;
+      min-width: 0
+    }
+
+    .glass {
+      border-radius: 14px;
+      box-shadow: 0 12px 40px #00000014;
+      transition: transform .28s, border-color .28s, box-shadow .28s
+    }
+
+    .glass:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 45px #00000020
+    }
+
+    .about-grid {
+      grid-template-columns: 1fr;
+      gap: 14px
+    }
+
+    .about-copy {
+      padding: clamp(24px, 3vw, 38px);
+      font-size: 1rem;
+      line-height: 2.1
+    }
+
+    .facts {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      padding: 0;
+      gap: 10px
+    }
+
+    .fact {
+      border-radius: 10px;
+      padding: 15px;
+      min-height: 110px;
+      align-items: flex-end
+    }
+
+    .fact strong {
+      font-size: .9rem;
+      line-height: 1.65
+    }
+
+    .edu-card {
+      padding: clamp(22px, 3vw, 34px);
+      grid-template-columns: 82px 1fr;
+      gap: 22px;
+      border-radius: 14px
+    }
+
+    .edu-mark {
+      width: 72px;
+      height: 72px;
+      border-radius: 20px
+    }
+
+    .edu-card h3 {
+      font-size: 1.2rem
+    }
+
+    .grades-wrap {
+      margin-top: 32px
+    }
+
+    .grades-heading {
+      margin-bottom: 15px
+    }
+
+    .grades-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px
+    }
+
+    .grade {
+      border-radius: 10px;
+      padding: 16px;
+      min-height: 92px;
+      box-shadow: none
+    }
+
+    .grade strong {
+      font-size: 1.25rem
+    }
+
+    .courses {
+      grid-template-columns: 1fr;
+      gap: 12px
+    }
+
+    .course {
+      min-height: 230px;
+      padding: 20px 24px;
+      display: grid;
+      grid-template-columns: 125px minmax(0, 1fr) auto;
+      grid-template-rows: auto auto;
+      column-gap: 18px;
+      align-items: center;
+      border-radius: 12px
+    }
+
+    .course-top {
+      grid-column: 1;
+      grid-row: 1/3;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 10px;
+      margin: 0
+    }
+
+    .course-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 13px
+    }
+
+    .course h3 {
+      grid-column: 2;
+      grid-row: 1;
+      margin: 0 0 5px;
+      font-size: 1.08rem
+    }
+
+    .course p {
+      grid-column: 2;
+      grid-row: 2;
+      margin: 0;
+      font-size: .86rem
+    }
+
+    .course-link {
+      grid-column: 3;
+      grid-row: 1/3;
+      white-space: nowrap;
+      font-size: .8rem
+    }
+
+    .course-note {
+      grid-column: 2/4
+    }
+
+    .projects {
+      grid-template-columns: 1fr;
+      gap: 12px
+    }
+
+    .project {
+      min-height: 0;
+      padding: 23px 26px;
+      display: grid;
+      grid-template-columns: 140px minmax(0, 1fr);
+      column-gap: 22px;
+      border-radius: 12px
+    }
+
+    .project-head {
+      grid-column: 1;
+      grid-row: 1/4;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 15px;
+      margin: 0
+    }
+
+    .project-no {
+      font-size: .72rem
+    }
+
+    .project-arrow {
+      width: 44px;
+      height: 44px;
+      border-radius: 14px
+    }
+
+    .project h3 {
+      grid-column: 2;
+      grid-row: 1;
+      margin: 0 0 5px
+    }
+
+    .project p {
+      grid-column: 2;
+      grid-row: 2;
+      margin: 0
+    }
+
+    .project .chips {
+      grid-column: 2;
+      grid-row: 3;
+      margin-top: 13px
+    }
+
+    .project .repo {
+      grid-column: 2;
+      grid-row: 4;
+      margin-top: 13px
+    }
+
+    .contact-heading {
+      grid-column: 1;
+      grid-row: 1;
+      text-align: start;
+      max-width: 320px;
+      margin: 0;
+      position: sticky;
+      top: 115px
+    }
+
+    .contact-heading h2 {
+      font-size: clamp(2.3rem, 4vw, 3.8rem);
+      line-height: 1.18
+    }
+
+    .contact-heading p {
+      font-size: .92rem;
+      line-height: 1.9
+    }
+
+    #contact .contact-grid {
+      grid-column: 2;
+      grid-row: 1;
+      grid-template-columns: 1fr;
+      gap: 12px
+    }
+
+    .contact-tile {
+      padding: 20px 22px;
+      border-radius: 12px
+    }
+
+    .contact-symbol {
+      border-radius: 13px
+    }
+
+    .footer {
+      padding: 28px 0 35px;
+      border-top: 1px solid var(--line)
+    }
+
+    @media(max-width:850px) {
+      .hero {
+        grid-template-columns: 1fr .8fr;
+        gap: 32px;
+        padding: 65px 0 85px
+      }
+
+      .portrait img {
+        height: 410px
+      }
+
+      .section>.wrap {
+        grid-template-columns: 1fr;
+        gap: 26px
+      }
+
+      .section-head {
+        position: static;
+        grid-column: 1
+      }
+
+      .section-head>div {
+        max-width: none
+      }
+
+      .section>.wrap>:not(.section-head) {
+        grid-column: 1
+      }
+
+      .contact-heading {
+        position: static;
+        grid-column: 1;
+        grid-row: auto;
+        max-width: none
+      }
+
+      #contact .contact-grid {
+        grid-column: 1;
+        grid-row: auto;
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+      }
+    }
+
+    @media(max-width:650px) {
+      .wrap {
+        width: min(100% - 32px, 560px)
+      }
+
+      .nav {
+        height: 70px
+      }
+
+      .links {
+        top: 70px;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+        gap: 10px
+      }
+
+      .hero {
+        min-height: 0;
+        grid-template-columns: 1fr;
+        padding: 58px 0 72px;
+        gap: 45px
+      }
+
+      h1 {
+        font-size: clamp(4rem, 17vw, 6rem);
+        line-height: .94
+      }
+
+      html[dir=rtl] h1 {
+        font-size: clamp(3.1rem, 13vw, 4.5rem);
+        line-height: 1.3
+      }
+
+      .kicker {
+        font-size: .66rem;
+        letter-spacing: .12em
+      }
+
+      .lead {
+        font-size: .97rem
+      }
+
+      .visual {
+        max-width: min(78%, 340px);
+        justify-self: center
+      }
+
+      .portrait {
+        box-shadow: 10px 10px 0 color-mix(in srgb, var(--accent) 24%, transparent)
+      }
+
+      .portrait img {
+        height: auto;
+        aspect-ratio: 4/5;
+        object-fit: cover
+      }
+
+      .section {
+        padding: 68px 0
+      }
+
+      .section>.wrap {
+        gap: 22px
+      }
+
+      .section-head {
+        margin: 0
+      }
+
+      .section h2 {
+        font-size: 2.5rem
+      }
+
+      html[dir=rtl] .section h2 {
+        font-size: 2.15rem
+      }
+
+      .facts {
+        grid-template-columns: 1fr
+      }
+
+      .fact {
+        min-height: 70px;
+        align-items: center
+      }
+
+      .edu-card {
+        grid-template-columns: 1fr;
+        gap: 15px
+      }
+
+      .edu-mark {
+        width: 62px;
+        height: 62px
+      }
+
+      .grades-grid {
+        grid-template-columns: 1fr 1fr
+      }
+
+      .course {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 12px;
+        padding: 20px
+      }
+
+      .course-top,
+      .course h3,
+      .course p,
+      .course-link,
+      .course-note {
+        grid-column: 1;
+        grid-row: auto
+      }
+
+      .course-top {
+        flex-direction: row;
+        align-items: center
+      }
+
+      .course-link {
+        white-space: normal
+      }
+
+      .project {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        padding: 20px
+      }
+
+      .project-head,
+      .project h3,
+      .project p,
+      .project .chips,
+      .project .repo {
+        grid-column: 1;
+        grid-row: auto
+      }
+
+      .project-head {
+        flex-direction: row;
+        align-items: center;
+        margin-bottom: 4px
+      }
+
+      #contact .contact-grid {
+        grid-template-columns: 1fr
+      }
+
+      .contact-heading h2 {
+        font-size: 2.55rem
+      }
+
+      .footer {
+        display: block
+      }
+
+      .footer span {
+        display: block;
+        margin: 5px 0
+      }
+    }
+
+    @media(max-width:380px) {
+      .actions {
+        gap: 5px
+      }
+
+      .iconbtn {
+        padding: 7px 9px
+      }
+
+      .grades-grid {
+        grid-template-columns: 1fr
+      }
+    }
+
+    @media(hover:none) {
+      .glass:hover {
+        transform: none;
+        box-shadow: 0 12px 40px #00000014
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      .glass,
+      .reveal {
+        transition: none !important
+      }
+    }
 
 
-/* Targeted layout refinements: contact heading alignment + smaller portrait */
-#contact .contact-heading{
- text-align:start!important;
- margin:0!important;
- width:100%;
- max-width:none;
- justify-self:start;
- align-self:start;
- position:sticky;
- top:115px;
-}
-#contact .contact-heading h2{margin-left:0;margin-right:0;text-align:start}
-#contact .contact-heading p{margin-left:0;margin-right:0;text-align:start}
-#contact .section-head{ text-align:start }
-.hero .visual{max-width:360px}
-.hero .portrait img{height:430px}
-@media(max-width:850px){
- #contact .contact-heading{position:static;justify-self:stretch}
- .hero .visual{max-width:320px}
- .hero .portrait img{height:380px}
-}
-@media(max-width:650px){
- .hero .visual{max-width:min(68%,290px)}
- .hero .portrait img{height:auto;aspect-ratio:4/5}
- #contact .contact-heading{width:100%;text-align:start!important}
- #contact .contact-heading h2,#contact .contact-heading p{text-align:start}
-}
+    /* Targeted layout refinements: contact heading alignment + smaller portrait */
+    #contact .contact-heading {
+      text-align: start !important;
+      margin: 0 !important;
+      width: 100%;
+      max-width: none;
+      justify-self: start;
+      align-self: start;
+      position: sticky;
+      top: 115px;
+    }
+
+    #contact .contact-heading h2 {
+      margin-left: 0;
+      margin-right: 0;
+      text-align: start
+    }
+
+    #contact .contact-heading p {
+      margin-left: 0;
+      margin-right: 0;
+      text-align: start
+    }
+
+    #contact .section-head {
+      text-align: start
+    }
+
+    .hero .visual {
+      max-width: 360px
+    }
+
+    .hero .portrait img {
+      height: 430px
+    }
+
+    @media(max-width:850px) {
+      #contact .contact-heading {
+        position: static;
+        justify-self: stretch
+      }
+
+      .hero .visual {
+        max-width: 320px
+      }
+
+      .hero .portrait img {
+        height: 380px
+      }
+    }
+
+    @media(max-width:650px) {
+      .hero .visual {
+        max-width: min(68%, 290px)
+      }
+
+      .hero .portrait img {
+        height: auto;
+        aspect-ratio: 4/5
+      }
+
+      #contact .contact-heading {
+        width: 100%;
+        text-align: start !important
+      }
+
+      #contact .contact-heading h2,
+      #contact .contact-heading p {
+        text-align: start
+      }
+    }
 
 
-/* FIX: make contact heading occupy the same sidebar column as sections 01–04 */
-#contact>.wrap{
- display:grid!important;
- grid-template-columns:minmax(180px,.36fr) minmax(0,1fr)!important;
- column-gap:clamp(30px,6vw,88px)!important;
- align-items:start!important;
-}
-#contact>.wrap>.contact-heading{
- grid-column:1!important;
- grid-row:1!important;
- width:auto!important;
- max-width:300px!important;
- justify-self:stretch!important;
- align-self:start!important;
- position:sticky!important;
- top:115px!important;
- margin:0!important;
- text-align:start!important;
-}
-#contact>.wrap>.contact-heading .num,
-#contact>.wrap>.contact-heading h2,
-#contact>.wrap>.contact-heading p{
- display:block;
- width:100%;
- max-width:none;
- margin-left:0!important;
- margin-right:0!important;
- text-align:start!important;
-}
-#contact>.wrap>.contact-grid{
- grid-column:2!important;
- grid-row:1!important;
- min-width:0;
-}
-@media(max-width:850px){
- #contact>.wrap{grid-template-columns:1fr!important;gap:26px!important}
- #contact>.wrap>.contact-heading{
-  grid-column:1!important;grid-row:1!important;position:static!important;
-  max-width:none!important;width:100%!important
- }
- #contact>.wrap>.contact-grid{
-  grid-column:1!important;grid-row:2!important;
-  grid-template-columns:repeat(2,minmax(0,1fr))!important
- }
-}
-@media(max-width:650px){
- #contact>.wrap{gap:22px!important}
- #contact>.wrap>.contact-grid{grid-template-columns:1fr!important}
-}
+    /* FIX: make contact heading occupy the same sidebar column as sections 01–04 */
+    #contact>.wrap {
+      display: grid !important;
+      grid-template-columns: minmax(180px, .36fr) minmax(0, 1fr) !important;
+      column-gap: clamp(30px, 6vw, 88px) !important;
+      align-items: start !important;
+    }
+
+    #contact>.wrap>.contact-heading {
+      grid-column: 1 !important;
+      grid-row: 1 !important;
+      width: auto !important;
+      max-width: 300px !important;
+      justify-self: stretch !important;
+      align-self: start !important;
+      position: sticky !important;
+      top: 115px !important;
+      margin: 0 !important;
+      text-align: start !important;
+    }
+
+    #contact>.wrap>.contact-heading .num,
+    #contact>.wrap>.contact-heading h2,
+    #contact>.wrap>.contact-heading p {
+      display: block;
+      width: 100%;
+      max-width: none;
+      margin-left: 0 !important;
+      margin-right: 0 !important;
+      text-align: start !important;
+    }
+
+    #contact>.wrap>.contact-grid {
+      grid-column: 2 !important;
+      grid-row: 1 !important;
+      min-width: 0;
+    }
+
+    @media(max-width:850px) {
+      #contact>.wrap {
+        grid-template-columns: 1fr !important;
+        gap: 26px !important
+      }
+
+      #contact>.wrap>.contact-heading {
+        grid-column: 1 !important;
+        grid-row: 1 !important;
+        position: static !important;
+        max-width: none !important;
+        width: 100% !important
+      }
+
+      #contact>.wrap>.contact-grid {
+        grid-column: 1 !important;
+        grid-row: 2 !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important
+      }
+    }
+
+    @media(max-width:650px) {
+      #contact>.wrap {
+        gap: 22px !important
+      }
+
+      #contact>.wrap>.contact-grid {
+        grid-template-columns: 1fr !important
+      }
+    }
 
 
-/* FINAL CONTACT SECTION LAYOUT: heading beside a 2x2 contact-card grid */
-#contact>.wrap{
- display:grid!important;
- grid-template-columns:minmax(210px,.72fr) minmax(0,1.28fr)!important;
- grid-template-areas:"contact-title contact-cards"!important;
- column-gap:clamp(28px,5vw,76px)!important;
- row-gap:24px!important;
- align-items:start!important;
-}
-#contact>.wrap>.contact-heading{
- grid-area:contact-title!important;
- position:static!important;
- width:100%!important;
- max-width:340px!important;
- margin:0!important;
- justify-self:start!important;
- align-self:start!important;
- text-align:start!important;
-}
-#contact>.wrap>.contact-heading .num,
-#contact>.wrap>.contact-heading h2,
-#contact>.wrap>.contact-heading p{
- text-align:start!important;
- margin-inline:0!important;
-}
-#contact>.wrap>.contact-grid{
- grid-area:contact-cards!important;
- display:grid!important;
- grid-template-columns:repeat(2,minmax(0,1fr))!important;
- gap:14px!important;
- min-width:0!important;
- align-self:start!important;
-}
-#contact .contact-tile{min-width:0}
-@media(max-width:850px){
- #contact>.wrap{
-  grid-template-columns:minmax(0,1fr)!important;
-  grid-template-areas:"contact-title" "contact-cards"!important;
-  gap:24px!important;
- }
- #contact>.wrap>.contact-heading{
-  grid-area:contact-title!important;
-  max-width:none!important;
-  width:100%!important;
- }
- #contact>.wrap>.contact-grid{
-  grid-area:contact-cards!important;
-  grid-template-columns:repeat(2,minmax(0,1fr))!important;
- }
-}
-@media(max-width:560px){
- #contact>.wrap>.contact-grid{grid-template-columns:1fr!important}
-}
+    /* FINAL CONTACT SECTION LAYOUT: heading beside a 2x2 contact-card grid */
+    #contact>.wrap {
+      display: grid !important;
+      grid-template-columns: minmax(210px, .72fr) minmax(0, 1.28fr) !important;
+      grid-template-areas: "contact-title contact-cards" !important;
+      column-gap: clamp(28px, 5vw, 76px) !important;
+      row-gap: 24px !important;
+      align-items: start !important;
+    }
+
+    #contact>.wrap>.contact-heading {
+      grid-area: contact-title !important;
+      position: static !important;
+      width: 100% !important;
+      max-width: 340px !important;
+      margin: 0 !important;
+      justify-self: start !important;
+      align-self: start !important;
+      text-align: start !important;
+    }
+
+    #contact>.wrap>.contact-heading .num,
+    #contact>.wrap>.contact-heading h2,
+    #contact>.wrap>.contact-heading p {
+      text-align: start !important;
+      margin-inline: 0 !important;
+    }
+
+    #contact>.wrap>.contact-grid {
+      grid-area: contact-cards !important;
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 14px !important;
+      min-width: 0 !important;
+      align-self: start !important;
+    }
+
+    #contact .contact-tile {
+      min-width: 0
+    }
+
+    @media(max-width:850px) {
+      #contact>.wrap {
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-template-areas: "contact-title" "contact-cards" !important;
+        gap: 24px !important;
+      }
+
+      #contact>.wrap>.contact-heading {
+        grid-area: contact-title !important;
+        max-width: none !important;
+        width: 100% !important;
+      }
+
+      #contact>.wrap>.contact-grid {
+        grid-area: contact-cards !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      }
+    }
+
+    @media(max-width:560px) {
+      #contact>.wrap>.contact-grid {
+        grid-template-columns: 1fr !important
+      }
+    }
 
 
-/* Contact heading uses the same inner structure as sections 01–04 */
-#contact>.wrap>.contact-heading{display:block!important;text-align:start!important}
-#contact>.wrap>.contact-heading>div{max-width:300px}
-#contact>.wrap>.contact-heading .num,
-#contact>.wrap>.contact-heading h2,
-#contact>.wrap>.contact-heading .section-intro{
- text-align:start!important;margin-inline:0!important
-}
-#contact>.wrap>.contact-heading .section-intro{max-width:340px}
-@media(max-width:850px){
- #contact>.wrap>.contact-heading>div,
- #contact>.wrap>.contact-heading .section-intro{max-width:none}
-}
+    /* Contact heading uses the same inner structure as sections 01–04 */
+    #contact>.wrap>.contact-heading {
+      display: block !important;
+      text-align: start !important
+    }
+
+    #contact>.wrap>.contact-heading>div {
+      max-width: 300px
+    }
+
+    #contact>.wrap>.contact-heading .num,
+    #contact>.wrap>.contact-heading h2,
+    #contact>.wrap>.contact-heading .section-intro {
+      text-align: start !important;
+      margin-inline: 0 !important
+    }
+
+    #contact>.wrap>.contact-heading .section-intro {
+      max-width: 340px
+    }
+
+    @media(max-width:850px) {
+
+      #contact>.wrap>.contact-heading>div,
+      #contact>.wrap>.contact-heading .section-intro {
+        max-width: none
+      }
+    }
 
 
-/* Mobile grid bug fix: section content was being forced into an off-screen second column */
-@media(max-width:850px){
- .section>.wrap>:not(.section-head){
-  grid-column:1!important;
-  min-width:0!important;
- }
- #projects>.wrap>.projects{
-  grid-column:1!important;
-  width:100%;
-  min-width:0;
- }
- #projects .project{min-width:0}
-}
+    /* Mobile grid bug fix: section content was being forced into an off-screen second column */
+    @media(max-width:850px) {
+      .section>.wrap>:not(.section-head) {
+        grid-column: 1 !important;
+        min-width: 0 !important;
+      }
+
+      #projects>.wrap>.projects {
+        grid-column: 1 !important;
+        width: 100%;
+        min-width: 0;
+      }
+
+      #projects .project {
+        min-width: 0
+      }
+    }
 
 
-/* RTL: align the complete 05 / label to the same right edge as 01–04 */
-html[dir="rtl"] #contact>.wrap>.contact-heading{
- direction:rtl!important;
- text-align:right!important;
-}
-html[dir="rtl"] #contact>.wrap>.contact-heading>div{
- width:100%;
- direction:rtl!important;
- text-align:right!important;
-}
-html[dir="rtl"] #contact>.wrap>.contact-heading .num{
- display:flex!important;
- width:100%!important;
- justify-content:flex-end!important;
- direction:ltr!important;
- text-align:right!important;
-}
-html[dir="rtl"] #contact>.wrap>.contact-heading h2,
-html[dir="rtl"] #contact>.wrap>.contact-heading .section-intro{
- text-align:right!important;
-}
+    /* RTL: align the complete 05 / label to the same right edge as 01–04 */
+    html[dir="rtl"] #contact>.wrap>.contact-heading {
+      direction: rtl !important;
+      text-align: right !important;
+    }
 
-</style></head>
-<body><div id="progress"></div><div class="ambient" aria-hidden="true"><i class="orb one"></i><i class="orb two"></i><i class="orb three"></i></div>
-<header class="top"><div class="wrap nav"><a class="logo" href="#home">OG</a><nav class="links" id="links"><a href="#about" data-k="navAbout">About</a><a href="#education" data-k="navEducation">Education</a><a href="#courses" data-k="navCourses">Courses</a><a href="#projects" data-k="navProjects">Projects</a><a href="#contact" data-k="navContact">Contact</a></nav><div class="actions"><button class="iconbtn" id="lang" aria-label="Change language">فا</button><button class="iconbtn" id="theme" aria-label="Toggle theme">☼</button><button class="iconbtn" onclick="window.print()" aria-label="Print résumé">↓</button><button class="iconbtn menu" id="menu" aria-label="Open menu">☰</button></div></div></header>
-<main id="home"><section class="wrap hero"><div class="hero-copy"><span class="pill"><i class="dot"></i><span data-k="status">Computer Engineering student · Open to opportunities</span></span><p class="kicker" data-k="eyebrow">OMIDREZA GHORBANI · COMPUTER ENGINEER</p><h1><span data-k="hello">Hello</span></h1><p class="lead" data-k="lead">I’m Omidreza Ghorbani, a Computer Engineering student at Amirkabir University of Technology, interested in software development, computer systems, and solving practical problems through code.</p><div class="cta"><a class="btn primary" href="#courses" data-k="work">Explore courses ↗</a><a class="btn" href="#contact" data-k="connect">Connect with me</a></div><div class="social"><a href="https://github.com/omidreza-ghorbani" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/omidreza-ghorbani/" target="_blank" rel="noopener">LinkedIn ↗</a></div></div><aside class="visual"><div class="portrait"><img src="data:image/webp;base64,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" alt="Omidreza Ghorbani"></div></aside></section>
-<section class="section" id="about"><div class="wrap"><div class="section-head reveal"><div><span class="num">01 / <span data-k="aboutLabel">INTRODUCTION</span></span><h2 data-k="aboutTitle">About me</h2></div><p class="section-intro" data-k="aboutIntro">A little about my academic background and interests.</p></div><div class="about-grid"><article class="glass about-copy reveal" data-k="aboutText">I am an undergraduate Computer Engineering student at Amirkabir University of Technology. My academic interests include programming, algorithms, operating systems, computer networks, databases, and software development. I enjoy learning through hands-on projects and exploring how software and computer systems work.</article><div class="glass facts reveal delay1"><div class="fact"><strong data-k="profileStatusValue">Student</strong></div><div class="fact"><strong data-k="profileWorkValue">Online course instructor</strong></div><div class="fact"><strong data-k="profileFocusValue">Learning, teaching & software development</strong></div></div></div></div></section>
-<section class="section" id="education"><div class="wrap"><div class="section-head reveal"><div><span class="num">02 / <span data-k="educationLabel">EDUCATION</span></span><h2 data-k="educationTitle">Academic background</h2></div></div><article class="glass edu-card reveal"><div class="edu-mark">A</div><div><h3 data-k="eduTitle">B.Sc. in Computer Engineering</h3><div class="edu-school" data-k="eduSchool">Amirkabir University of Technology (Tehran Polytechnic)</div></div></article><div class="grades-wrap reveal"><div class="grades-heading"><span class="num" data-k="gradesLabel">TOP GRADES</span><h3 data-k="gradesTitle">Top grades</h3></div><div class="grades-grid"><div class="grade glass"><span data-k="grade1">Computer Fundamentals & Programming</span><strong>19/24</strong></div><div class="grade glass"><span data-k="grade2">Advanced Programming</span><strong>19.2</strong></div><div class="grade glass"><span data-k="grade3">Data Structures & Algorithms</span><strong>19.78</strong></div><div class="grade glass"><span data-k="grade4">Discrete Mathematics</span><strong>20</strong></div><div class="grade glass"><span data-k="grade5">Operating Systems</span><strong class="grade-empty">&nbsp;</strong></div><div class="grade glass"><span data-k="grade6">Computer Networks</span><strong class="grade-empty">&nbsp;</strong></div><div class="grade glass"><span data-k="grade7">Artificial Intelligence</span><strong class="grade-empty">&nbsp;</strong></div><div class="grade glass"><span data-k="grade8">Database Design</span><strong class="grade-empty">&nbsp;</strong></div></div></div></div></section>
-<section class="section" id="courses"><div class="wrap"><div class="section-head reveal"><div><span class="num">03 / <span data-k="coursesLabel">TEACHING</span></span><h2 data-k="coursesTitle">Courses taught</h2></div><p class="section-intro" data-k="coursesIntro">Selected learning topics and course resources.</p></div><div class="courses">
-<article class="glass course reveal"><div class="course-top"><span class="course-tag">COURSE / 01</span><span class="course-icon">&lt;/&gt;</span></div><h3 data-k="course1">مبانی برنامه‌نویسی و حل مسئله</h3><p data-k="courseDesc">آشنایی با مفاهیم پایه برنامه‌نویسی، الگوریتم و تفکر حل مسئله.</p><a class="course-link" href="https://maktabkhooneh.org/" target="_blank" rel="noopener" data-k="maktabLink">مشاهده در مکتب‌خونه ↗</a></article>
-<article class="glass course reveal delay1"><div class="course-top"><span class="course-tag">COURSE / 02</span><span class="course-icon">Py</span></div><h3 data-k="course2">برنامه‌نویسی پایتون</h3><p data-k="courseDesc">مفاهیم مقدماتی پایتون و پیاده‌سازی تمرین‌های کاربردی.</p><a class="course-link" href="https://mktb.me/0tw1" target="_blank" rel="noopener" data-k="maktabLink">مشاهده در مکتب‌خونه ↗</a></article>
-<article class="glass course reveal"><div class="course-top"><span class="course-tag">COURSE / 03</span><span class="course-icon">DB</span></div><h3 data-k="course3">مبانی پایگاه داده و SQL</h3><p data-k="courseDesc">مفاهیم مقدماتی پایتون و پایگاه داده با تمرین‌های عملی.</p><a class="course-link" href="https://cafetadris.com/maharat" target="_blank" rel="noopener" data-k="cafeLink">مشاهده در کافه‌تدریس ↗</a></article>
-<article class="glass course reveal delay1"><div class="course-top"><span class="course-tag">COURSE / 04</span><span class="course-icon">⌘</span></div><h3 data-k="course4">ساختمان داده و الگوریتم‌ها</h3><p data-k="courseDesc">آشنایی با ساختارهای داده پرکاربرد و تحلیل الگوریتم‌ها.</p><a class="course-link" href="https://mktb.me/k77d" target="_blank" rel="noopener" data-k="maktabLink">مشاهده در مکتب‌خونه ↗</a></article>
-</div><p class="course-note" data-k="courseNote">این چهار کارت صرفاً نمونه‌ی نمایشی‌اند؛ لینک‌ها به منابع آموزشی پلتفرم‌ها می‌روند و به معنی انتشار یا تدریس این دوره‌ها توسط من نیستند.</p></div></section>
-<section class="section" id="projects"><div class="wrap"><div class="section-head reveal"><div><span class="num">04 / <span data-k="projectsLabel">SELECTED WORK</span></span><h2 data-k="projectsTitle">Projects</h2></div><p class="section-intro" data-k="projectsIntro">Selected projects from my GitHub repositories.</p></div><div class="projects">
-<article class="glass project reveal"><div class="project-head"><span class="project-no">PROJECT / 01</span><a class="project-arrow" href="https://github.com/omidreza-ghorbani/Library-Management" target="_blank" rel="noopener">↗</a></div><h3>Library Management System</h3><p data-k="libText">Java-based library application with role-based access, borrowing and returns, purchases, penalties, reporting, and activity logging.</p><div class="chips"><span class="chip">Java</span><span class="chip">OOP</span><span class="chip">CLI</span></div><a class="repo" href="https://github.com/omidreza-ghorbani/Library-Management" target="_blank" rel="noopener" data-k="repo">View repository ↗</a></article>
-<article class="glass project reveal delay1"><div class="project-head"><span class="project-no">PROJECT / 02</span><a class="project-arrow" href="https://github.com/omidreza-ghorbani/Bank-Management-System" target="_blank" rel="noopener">↗</a></div><h3>Bank Management System</h3><p data-k="bankText">Python and Tkinter banking application featuring authentication, account operations, transaction history, and custom data structures.</p><div class="chips"><span class="chip">Python</span><span class="chip">Tkinter</span><span class="chip">Data Structures</span></div><a class="repo" href="https://github.com/omidreza-ghorbani/Bank-Management-System" target="_blank" rel="noopener" data-k="repo">View repository ↗</a></article>
-<article class="glass project reveal"><div class="project-head"><span class="project-no">PROJECT / 03</span><a class="project-arrow" href="https://github.com/omidreza-ghorbani/pacman" target="_blank" rel="noopener">↗</a></div><h3>Pac-Man Mini Game</h3><p data-k="pacText">A Pac-Man game built in C with Raylib, including sound effects, a high-score table, and a replay feature.</p><div class="chips"><span class="chip">C</span><span class="chip">Raylib</span><span class="chip">Game Development</span></div><a class="repo" href="https://github.com/omidreza-ghorbani/pacman" target="_blank" rel="noopener" data-k="repo">View repository ↗</a></article>
-<article class="glass project reveal delay1"><div class="project-head"><span class="project-no">PROJECT / 04</span><a class="project-arrow" href="https://github.com/omidreza-ghorbani/simple-fernet-tool" target="_blank" rel="noopener">↗</a></div><h3>Simple Fernet Tool</h3><p data-k="fernetText">A small utility for generating encryption keys and encrypting or decrypting text with Fernet.</p><div class="chips"><span class="chip">Python</span><span class="chip">Cryptography</span><span class="chip">Fernet</span></div><a class="repo" href="https://github.com/omidreza-ghorbani/simple-fernet-tool" target="_blank" rel="noopener" data-k="repo">View repository ↗</a></article>
-</div></div></section>
-<section class="section" id="contact"><div class="wrap"><div class="section-head contact-heading reveal"><div><span class="num">05 / <span data-k="contactLabel">LET'S CONNECT</span></span><h2 data-k="contactTitle">Let’s build something great.</h2></div><p class="section-intro" data-k="contactText">Have a project, an idea, or an opportunity? I’d love to hear from you.</p></div><div class="contact-grid">
-<a class="contact-tile glass reveal" href="mailto:ghorbani.402c@gmail.com"><span class="contact-symbol">✉</span><span class="contact-detail"><small data-k="emailLabel">EMAIL</small><strong>ghorbani.402c@gmail.com</strong></span><span class="contact-arrow">↗</span></a>
-<a class="contact-tile glass reveal delay1" href="https://t.me/rn_gh" target="_blank" rel="noopener"><span class="contact-symbol">➤</span><span class="contact-detail"><small>TELEGRAM</small><strong>@rn_gh</strong></span><span class="contact-arrow">↗</span></a>
-<a class="contact-tile glass reveal delay2" href="https://www.linkedin.com/in/omidreza-ghorbani/" target="_blank" rel="noopener"><span class="contact-symbol">in</span><span class="contact-detail"><small>LINKEDIN</small><strong>Omidreza Ghorbani</strong></span><span class="contact-arrow">↗</span></a>
-<a class="contact-tile glass reveal delay3" href="https://github.com/omidreza-ghorbani" target="_blank" rel="noopener"><span class="contact-symbol">⌘</span><span class="contact-detail"><small>GITHUB</small><strong>omidreza-ghorbani</strong></span><span class="contact-arrow">↗</span></a>
-</div></div></section></main>
-<footer class="wrap footer"><span>© <span id="year"></span> Omidreza Ghorbani</span><span data-k="footer">Designed & built with care.</span></footer>
-<script>
-const T={en:{navAbout:"About",navEducation:"Education",navCourses:"Courses",navProjects:"Projects",navContact:"Contact",status:"Computer Engineering student · Open to opportunities",eyebrow:"OMIDREZA GHORBANI · COMPUTER ENGINEERING",hello:"Welcome!",lead:"Explore my journey in learning, teaching, and creating with technology.",work:"Explore courses ↗",connect:"Connect with me",role:"Computer Engineering Student",aboutLabel:"INTRODUCTION",aboutTitle:"About me",aboutIntro:"A little about my academic background and interests.",aboutText:"I’m Omidreza Ghorbani, a Computer Engineering student at Amirkabir University of Technology, driven by curiosity to turn ideas into practical software and explore new possibilities through code.",profileStatusValue:"Student",profileWorkValue:"Course instructor",profileFocusValue:"Always learning",educationLabel:"EDUCATION",educationTitle:"Academic background",gradesLabel:"ACADEMIC HIGHLIGHTS",gradesTitle:"Top grades",grade1:"Computer Fundamentals & Programming",grade2:"Advanced Programming",grade3:"Data Structures & Algorithms",grade4:"Discrete Mathematics",grade5:"Operating Systems",grade6:"Computer Networks",grade7:"Artificial Intelligence",grade8:"Database Design",eduTitle:"B.Sc. in Computer Engineering",eduSchool:"Amirkabir University of Technology (Tehran Polytechnic)",coursesLabel:"TEACHING",coursesTitle:"Courses taught",coursesIntro:"Selected learning topics and course resources.",course1:"Programming fundamentals & problem solving",course2:"Python programming",course3:"Database fundamentals & SQL",course4:"Data structures & algorithms",courseDesc:"An introductory learning path with practical exercises and guided examples.",maktabLink:"Explore on Maktabkhooneh ↗",cafeLink:"Explore on CafeTadris ↗",courseNote:"These four cards are visual placeholders. Links lead to learning-platform resources and do not imply that I have published or taught these courses.",projectsLabel:"SELECTED WORK",projectsTitle:"Projects",projectsIntro:"Selected projects from my GitHub repositories.",libText:"Java-based library application with role-based access, borrowing and returns, purchases, penalties, reporting, and activity logging.",bankText:"Python and Tkinter banking application featuring authentication, account operations, transaction history, and custom data structures.",pacText:"A Pac-Man game built in C with Raylib, including sound effects, a high-score table, and a replay feature.",fernetText:"A small utility for generating encryption keys and encrypting or decrypting text with Fernet.",repo:"View repository ↗",contactLabel:"LET'S CONNECT",contactTitle:"Let’s build something great.",contactText:"Have a project, an idea, or an opportunity? I’d love to hear from you.",emailLabel:"EMAIL",footer:"Designed & built with care."},
-fa:{navAbout:"درباره من",navEducation:"تحصیلات",navCourses:"دوره‌ها",navProjects:"پروژه‌ها",navContact:"ارتباط",status:"دانشجوی مهندسی کامپیوتر · آماده فرصت‌های جدید",eyebrow:"امیدرضا قربانی · مهندس کامپیوتر",hello:"سلام!",lead:"اینجا می‌تونی با مسیر من در یادگیری، آموزش و ساختن چیزهای تازه در دنیای فناوری آشنا بشی.",work:"مشاهده دوره‌ها ↗",connect:"ارتباط با من",role:"دانشجوی مهندسی کامپیوتر",aboutLabel:"معرفی",aboutTitle:"درباره من",aboutIntro:"نگاهی کوتاه به پیشینه تحصیلی و علایق من.",aboutText:"من امیدرضا قربانی هستم. با نگاهی کنجکاو به دنیای فناوری، از تبدیل ایده‌ها به راهکارهای نرم‌افزاری و ساختن تجربه‌های تازه با کدنویسی لذت می‌برم.",profileStatusValue:"دانشجو",profileWorkValue:"مدرس دوره",profileFocusValue:"در حال یادگیری",educationLabel:"تحصیلات",educationTitle:"سوابق تحصیلی",gradesLabel:"نمرات برتر",gradesTitle:"نمرات برتر",grade1:"مبانی کامپیوتر و برنامه‌نویسی",grade2:"برنامه‌نویسی پیشرفته",grade3:"ساختمان داده و الگوریتم",grade4:"ریاضیات گسسته",grade5:"سیستم‌های عامل",grade6:"شبکه‌های کامپیوتری",grade7:"هوش مصنوعی",grade8:"طراحی پایگاه داده",eduTitle:"کارشناسی مهندسی کامپیوتر",eduSchool:"دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)",coursesLabel:"تدریس",coursesTitle:"دوره‌های تدریس‌شده",coursesIntro:"موضوعات آموزشی و منابع مرتبط با دوره‌ها.",course1:"مبانی برنامه‌نویسی و حل مسئله",course2:"برنامه‌نویسی پایتون",course3:"مبانی پایگاه داده و SQL",course4:"ساختمان داده و الگوریتم‌ها",courseDesc:"مسیر آموزشی مقدماتی همراه با مثال‌ها و تمرین‌های کاربردی.",maktabLink:"مشاهده در مکتب‌خونه ↗",cafeLink:"مشاهده در کافه‌تدریس ↗",courseNote:"این چهار کارت صرفاً نمونه‌ی نمایشی‌اند؛ لینک‌ها به منابع پلتفرم‌های آموزشی می‌روند و به معنی انتشار یا تدریس این دوره‌ها توسط من نیستند.",projectsLabel:"نمونه‌کارها",projectsTitle:"پروژه‌ها",projectsIntro:"چند پروژه منتخب از مخازن گیت‌هاب من.",libText:"سامانه مدیریت کتابخانه با Java شامل نقش‌های کاربری، امانت و بازگشت منابع، خرید، محاسبه جریمه، گزارش‌گیری و ثبت رویدادها.",bankText:"سامانه بانکی با Python و Tkinter شامل احراز هویت، مدیریت حساب، عملیات مالی، تاریخچه تراکنش‌ها و پیاده‌سازی ساختارهای داده.",pacText:"بازی پک‌من با زبان C و کتابخانه Raylib همراه با افکت صوتی، جدول ۱۰ رکورد برتر و قابلیت بازپخش بازی.",fernetText:"ابزاری ساده برای تولید کلید رمزنگاری و رمزگذاری یا رمزگشایی متن با استفاده از Fernet.",repo:"مشاهده مخزن ↗",contactLabel:"در ارتباط باشیم",contactTitle:"بیایید با هم چیزی عالی بسازیم.",contactText:"برای همکاری، مطرح‌کردن ایده یا فرصت‌های حرفه‌ای خوشحال می‌شوم از شما بشنوم.",emailLabel:"ایمیل",footer:"با دقت ساخته شده است."}};
-let lang="en";const root=document.documentElement;
-function setLang(x){lang=x;root.lang=x;root.dir=x==="fa"?"rtl":"ltr";document.querySelectorAll("[data-k]").forEach(e=>{const k=e.dataset.k;if(T[x][k])e.textContent=T[x][k]});document.getElementById("lang").textContent=x==="en"?"فا":"EN";document.title=x==="fa"?"امیدرضا قربانی | رزومه و نمونه‌کار":"Omidreza Ghorbani | Portfolio";document.documentElement.style.setProperty("--font",x==="fa"?"Vazirmatn":"DM Sans")}
-document.getElementById("lang").addEventListener("click",()=>setLang(lang==="en"?"fa":"en"));
-document.getElementById("theme").addEventListener("click",()=>{root.dataset.theme=root.dataset.theme==="light"?"dark":"light";document.getElementById("theme").textContent=root.dataset.theme==="light"?"☾":"☼";const meta=document.querySelector('meta[name="theme-color"]');if(meta)meta.content=root.dataset.theme==="light"?"#f4f6fc":"#080b16"});
-document.getElementById("menu").addEventListener("click",()=>document.getElementById("links").classList.toggle("open"));
-document.querySelectorAll(".links a").forEach(a=>a.addEventListener("click",()=>document.getElementById("links").classList.remove("open")));
-document.getElementById("year").textContent=new Date().getFullYear();
-const progress=document.getElementById("progress");function updateProgress(){const h=document.documentElement.scrollHeight-innerHeight;progress.style.width=(h>0?scrollY/h*100:0)+"%"}addEventListener("scroll",updateProgress,{passive:true});updateProgress();
-const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");observer.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
-const sections=[...document.querySelectorAll("main section[id]")],navLinks=[...document.querySelectorAll(".links a")];const navObserver=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting)navLinks.forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+e.target.id))}),{rootMargin:"-35% 0px -55% 0px"});sections.forEach(s=>navObserver.observe(s));
-</script></body></html>
+    html[dir="rtl"] #contact>.wrap>.contact-heading>div {
+      width: 100%;
+      direction: rtl !important;
+      text-align: right !important;
+    }
+
+    html[dir="rtl"] #contact>.wrap>.contact-heading .num {
+      display: flex !important;
+      width: 100% !important;
+      justify-content: flex-end !important;
+      direction: ltr !important;
+      text-align: right !important;
+    }
+
+    html[dir="rtl"] #contact>.wrap>.contact-heading h2,
+    html[dir="rtl"] #contact>.wrap>.contact-heading .section-intro {
+      text-align: right !important;
+    }
+  </style>
+</head>
+
+<body>
+  <div id="progress"></div>
+  <div class="ambient" aria-hidden="true"><i class="orb one"></i><i class="orb two"></i><i class="orb three"></i></div>
+  <header class="top">
+    <div class="wrap nav"><a class="logo" href="#home">OG</a>
+      <nav class="links" id="links"><a href="#about" data-k="navAbout">About</a><a href="#education"
+          data-k="navEducation">Education</a><a href="#courses" data-k="navCourses">Courses</a><a href="#projects"
+          data-k="navProjects">Projects</a><a href="#contact" data-k="navContact">Contact</a></nav>
+      <div class="actions"><button class="iconbtn" id="lang" aria-label="Change language">فا</button><button
+          class="iconbtn" id="theme" aria-label="Toggle theme">☼</button><button class="iconbtn"
+          onclick="window.print()" aria-label="Print résumé">↓</button><button class="iconbtn menu" id="menu"
+          aria-label="Open menu">☰</button></div>
+    </div>
+  </header>
+  <main id="home">
+    <section class="wrap hero">
+      <div class="hero-copy"><span class="pill"><i class="dot"></i><span data-k="status">Computer Engineering student ·
+            Open to opportunities</span></span>
+        <p class="kicker" data-k="eyebrow">OMIDREZA GHORBANI · COMPUTER ENGINEER</p>
+        <h1><span data-k="hello">Hello</span></h1>
+        <p class="lead" data-k="lead">I’m Omidreza Ghorbani, a Computer Engineering student at Amirkabir University of
+          Technology, interested in software development, computer systems, and solving practical problems through code.
+        </p>
+        <div class="cta"><a class="btn primary" href="#courses" data-k="work">Explore courses ↗</a><a class="btn"
+            href="#contact" data-k="connect">Connect with me</a></div>
+        <div class="social"><a href="https://github.com/omidreza-ghorbani" target="_blank" rel="noopener">GitHub ↗</a><a
+            href="https://www.linkedin.com/in/omidreza-ghorbani/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+      </div>
+      <aside class="visual">
+        <div class="portrait"><img
+            src="data:image/webp;base64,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"
+            alt="Omidreza Ghorbani"></div>
+      </aside>
+    </section>
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><span class="num">01 / <span data-k="aboutLabel">INTRODUCTION</span></span>
+            <h2 data-k="aboutTitle">About me</h2>
+          </div>
+          <p class="section-intro" data-k="aboutIntro">A little about my academic background and interests.</p>
+        </div>
+        <div class="about-grid">
+          <article class="glass about-copy reveal" data-k="aboutText">I am an undergraduate Computer Engineering student
+            at Amirkabir University of Technology. My academic interests include programming, algorithms, operating
+            systems, computer networks, databases, and software development. I enjoy learning through hands-on projects
+            and exploring how software and computer systems work.</article>
+          <div class="glass facts reveal delay1">
+            <div class="fact"><strong data-k="profileStatusValue">Student</strong></div>
+            <div class="fact"><strong data-k="profileWorkValue">Online course instructor</strong></div>
+            <div class="fact"><strong data-k="profileFocusValue">Learning, teaching & software development</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="education">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><span class="num">02 / <span data-k="educationLabel">EDUCATION</span></span>
+            <h2 data-k="educationTitle">Academic background</h2>
+          </div>
+        </div>
+        <article class="glass edu-card reveal">
+          <div class="edu-mark">A</div>
+          <div>
+            <h3 data-k="eduTitle">B.Sc. in Computer Engineering</h3>
+            <div class="edu-school" data-k="eduSchool">Amirkabir University of Technology (Tehran Polytechnic)</div>
+          </div>
+        </article>
+        <div class="grades-wrap reveal">
+          <div class="grades-heading"><span class="num" data-k="gradesLabel">TOP GRADES</span>
+            <h3 data-k="gradesTitle">Top grades</h3>
+          </div>
+          <div class="grades-grid">
+            <div class="grade glass"><span data-k="grade1">Computer Fundamentals &
+                Programming</span><strong>19/24</strong></div>
+            <div class="grade glass"><span data-k="grade2">Advanced Programming</span><strong>19.2</strong></div>
+            <div class="grade glass"><span data-k="grade3">Data Structures & Algorithms</span><strong>19.78</strong>
+            </div>
+            <div class="grade glass"><span data-k="grade4">Discrete Mathematics</span><strong>20</strong></div>
+            <div class="grade glass"><span data-k="grade5">Operating Systems</span><strong
+                class="grade-empty">&nbsp;</strong></div>
+            <div class="grade glass"><span data-k="grade6">Computer Networks</span><strong
+                class="grade-empty">&nbsp;</strong></div>
+            <div class="grade glass"><span data-k="grade7">Artificial Intelligence</span><strong
+                class="grade-empty">&nbsp;</strong></div>
+            <div class="grade glass"><span data-k="grade8">Database Design</span><strong
+                class="grade-empty">&nbsp;</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="courses">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><span class="num">03 / <span data-k="coursesLabel">TEACHING</span></span>
+            <h2 data-k="coursesTitle">Courses taught</h2>
+          </div>
+          <p class="section-intro" data-k="coursesIntro">Selected learning topics and course resources.</p>
+        </div>
+        <div class="courses">
+          <article class="glass course reveal">
+            <div class="course-top">
+              <span class="course-tag">COURSE / 01</span>
+              <span class="course-icon">C</span>
+            </div>
+            <h3 data-k="courseC">آموزش برنامه‌نویسی به زبان C</h3>
+            <p data-k="courseCDesc">آموزش مفاهیم پایه و پیشرفته برنامه‌نویسی با زبان C.</p>
+            <a class="course-link" href="#course-c" data-k="courseCLink">مشاهده دوره ↗</a>
+          </article>
+
+          <article class="glass course reveal">
+            <div class="course-top">
+              <span class="course-tag">COURSE / 02</span>
+              <span class="course-icon">Py</span>
+            </div>
+            <h3 data-k="coursePython">آموزش برنامه‌نویسی به زبان Python</h3>
+            <p data-k="coursePythonDesc">آموزش اصول برنامه‌نویسی و توسعه نرم‌افزار با پایتون.</p>
+            <a class="course-link" href="#course-python" data-k="coursePythonLink">مشاهده دوره ↗</a>
+          </article>
+        </div>
+        <p class="course-note" data-k="courseNote">این چهار کارت صرفاً نمونه‌ی نمایشی‌اند؛ لینک‌ها به منابع آموزشی
+          پلتفرم‌ها می‌روند و به معنی انتشار یا تدریس این دوره‌ها توسط من نیستند.</p>
+      </div>
+    </section>
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><span class="num">04 / <span data-k="projectsLabel">SELECTED WORK</span></span>
+            <h2 data-k="projectsTitle">Projects</h2>
+          </div>
+          <p class="section-intro" data-k="projectsIntro">Selected projects from my GitHub repositories.</p>
+        </div>
+        <div class="projects">
+          <article class="glass project reveal">
+            <div class="project-head"><span class="project-no">PROJECT / 01</span><a class="project-arrow"
+                href="https://github.com/omidreza-ghorbani/Library-Management" target="_blank" rel="noopener">↗</a>
+            </div>
+            <h3>Library Management System</h3>
+            <p data-k="libText">Java-based library application with role-based access, borrowing and returns, purchases,
+              penalties, reporting, and activity logging.</p>
+            <div class="chips"><span class="chip">Java</span><span class="chip">OOP</span><span class="chip">CLI</span>
+            </div><a class="repo" href="https://github.com/omidreza-ghorbani/Library-Management" target="_blank"
+              rel="noopener" data-k="repo">View repository ↗</a>
+          </article>
+          <article class="glass project reveal delay1">
+            <div class="project-head"><span class="project-no">PROJECT / 02</span><a class="project-arrow"
+                href="https://github.com/omidreza-ghorbani/Bank-Management-System" target="_blank" rel="noopener">↗</a>
+            </div>
+            <h3>Bank Management System</h3>
+            <p data-k="bankText">Python and Tkinter banking application featuring authentication, account operations,
+              transaction history, and custom data structures.</p>
+            <div class="chips"><span class="chip">Python</span><span class="chip">Tkinter</span><span class="chip">Data
+                Structures</span></div><a class="repo"
+              href="https://github.com/omidreza-ghorbani/Bank-Management-System" target="_blank" rel="noopener"
+              data-k="repo">View repository ↗</a>
+          </article>
+          <article class="glass project reveal">
+            <div class="project-head"><span class="project-no">PROJECT / 03</span><a class="project-arrow"
+                href="https://github.com/omidreza-ghorbani/pacman" target="_blank" rel="noopener">↗</a></div>
+            <h3>Pac-Man Mini Game</h3>
+            <p data-k="pacText">A Pac-Man game built in C with Raylib, including sound effects, a high-score table, and
+              a replay feature.</p>
+            <div class="chips"><span class="chip">C</span><span class="chip">Raylib</span><span class="chip">Game
+                Development</span></div><a class="repo" href="https://github.com/omidreza-ghorbani/pacman"
+              target="_blank" rel="noopener" data-k="repo">View repository ↗</a>
+          </article>
+          <article class="glass project reveal delay1">
+            <div class="project-head"><span class="project-no">PROJECT / 04</span><a class="project-arrow"
+                href="https://github.com/omidreza-ghorbani/simple-fernet-tool" target="_blank" rel="noopener">↗</a>
+            </div>
+            <h3>Simple Fernet Tool</h3>
+            <p data-k="fernetText">A small utility for generating encryption keys and encrypting or decrypting text with
+              Fernet.</p>
+            <div class="chips"><span class="chip">Python</span><span class="chip">Cryptography</span><span
+                class="chip">Fernet</span></div><a class="repo"
+              href="https://github.com/omidreza-ghorbani/simple-fernet-tool" target="_blank" rel="noopener"
+              data-k="repo">View repository ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="section-head contact-heading reveal">
+          <div><span class="num">05 / <span data-k="contactLabel">LET'S CONNECT</span></span>
+            <h2 data-k="contactTitle">Let’s build something great.</h2>
+          </div>
+          <p class="section-intro" data-k="contactText">Have a project, an idea, or an opportunity? I’d love to hear
+            from you.</p>
+        </div>
+        <div class="contact-grid">
+          <a class="contact-tile glass reveal" href="mailto:ghorbani.402c@gmail.com"><span
+              class="contact-symbol">✉</span><span class="contact-detail"><small
+                data-k="emailLabel">EMAIL</small><strong>ghorbani.402c@gmail.com</strong></span><span
+              class="contact-arrow">↗</span></a>
+          <a class="contact-tile glass reveal delay1" href="https://t.me/rn_gh" target="_blank" rel="noopener"><span
+              class="contact-symbol">➤</span><span
+              class="contact-detail"><small>TELEGRAM</small><strong>@rn_gh</strong></span><span
+              class="contact-arrow">↗</span></a>
+          <a class="contact-tile glass reveal delay2" href="https://www.linkedin.com/in/omidreza-ghorbani/"
+            target="_blank" rel="noopener"><span class="contact-symbol">in</span><span
+              class="contact-detail"><small>LINKEDIN</small><strong>Omidreza Ghorbani</strong></span><span
+              class="contact-arrow">↗</span></a>
+          <a class="contact-tile glass reveal delay3" href="https://github.com/omidreza-ghorbani" target="_blank"
+            rel="noopener"><span class="contact-symbol">⌘</span><span
+              class="contact-detail"><small>GITHUB</small><strong>omidreza-ghorbani</strong></span><span
+              class="contact-arrow">↗</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><span>© <span id="year"></span> Omidreza Ghorbani</span><span data-k="footer">Designed &
+      built with care.</span></footer>
+  <script>
+    const T = {
+      en: {navAbout: "About", navEducation: "Education", navCourses: "Courses", navProjects: "Projects", navContact: "Contact", status: "Computer Engineering student · Open to opportunities", eyebrow: "OMIDREZA GHORBANI · COMPUTER ENGINEERING", hello: "Welcome!", lead: "Explore my journey in learning, teaching, and creating with technology.", work: "Explore courses ↗", connect: "Connect with me", role: "Computer Engineering Student", aboutLabel: "INTRODUCTION", aboutTitle: "About me", aboutIntro: "A little about my academic background and interests.", aboutText: "I’m Omidreza Ghorbani, a Computer Engineering student at Amirkabir University of Technology, driven by curiosity to turn ideas into practical software and explore new possibilities through code.", profileStatusValue: "Student", profileWorkValue: "Course instructor", profileFocusValue: "Always learning", educationLabel: "EDUCATION", educationTitle: "Academic background", gradesLabel: "ACADEMIC HIGHLIGHTS", gradesTitle: "Top grades", grade1: "Computer Fundamentals & Programming", grade2: "Advanced Programming", grade3: "Data Structures & Algorithms", grade4: "Discrete Mathematics", grade5: "Operating Systems", grade6: "Computer Networks", grade7: "Artificial Intelligence", grade8: "Database Design", eduTitle: "B.Sc. in Computer Engineering", eduSchool: "Amirkabir University of Technology (Tehran Polytechnic)", coursesLabel: "TEACHING", coursesTitle: "Courses taught", coursesIntro: "Selected learning topics and course resources.", course1: "Programming fundamentals & problem solving", course2: "Python programming", course3: "Database fundamentals & SQL", course4: "Data structures & algorithms", courseDesc: "An introductory learning path with practical exercises and guided examples.", maktabLink: "Explore on Maktabkhooneh ↗", cafeLink: "Explore on CafeTadris ↗", courseNote: "These four cards are visual placeholders. Links lead to learning-platform resources and do not imply that I have published or taught these courses.", projectsLabel: "SELECTED WORK", projectsTitle: "Projects", projectsIntro: "Selected projects from my GitHub repositories.", libText: "Java-based library application with role-based access, borrowing and returns, purchases, penalties, reporting, and activity logging.", bankText: "Python and Tkinter banking application featuring authentication, account operations, transaction history, and custom data structures.", pacText: "A Pac-Man game built in C with Raylib, including sound effects, a high-score table, and a replay feature.", fernetText: "A small utility for generating encryption keys and encrypting or decrypting text with Fernet.", repo: "View repository ↗", contactLabel: "LET'S CONNECT", contactTitle: "Let’s build something great.", contactText: "Have a project, an idea, or an opportunity? I’d love to hear from you.", emailLabel: "EMAIL", footer: "Designed & built with care.",courseC: "C Programming Course",courseCDesc: "Learn programming with C language.",courseCLink: "View Course ↗",coursePython: "Python Programming Course",coursePythonDesc: "Learn programming with Python.",coursePythonLink: "View Course ↗"},
+      fa: {navAbout: "درباره من", navEducation: "تحصیلات", navCourses: "دوره‌ها", navProjects: "پروژه‌ها", navContact: "ارتباط", status: "دانشجوی مهندسی کامپیوتر · آماده فرصت‌های جدید", eyebrow: "امیدرضا قربانی · مهندس کامپیوتر", hello: "سلام!", lead: "اینجا می‌تونی با مسیر من در یادگیری، آموزش و ساختن چیزهای تازه در دنیای فناوری آشنا بشی.", work: "مشاهده دوره‌ها ↗", connect: "ارتباط با من", role: "دانشجوی مهندسی کامپیوتر", aboutLabel: "معرفی", aboutTitle: "درباره من", aboutIntro: "نگاهی کوتاه به پیشینه تحصیلی و علایق من.", aboutText: "من امیدرضا قربانی هستم. با نگاهی کنجکاو به دنیای فناوری، از تبدیل ایده‌ها به راهکارهای نرم‌افزاری و ساختن تجربه‌های تازه با کدنویسی لذت می‌برم.", profileStatusValue: "دانشجو", profileWorkValue: "مدرس دوره", profileFocusValue: "در حال یادگیری", educationLabel: "تحصیلات", educationTitle: "سوابق تحصیلی", gradesLabel: "نمرات برتر", gradesTitle: "نمرات برتر", grade1: "مبانی کامپیوتر و برنامه‌نویسی", grade2: "برنامه‌نویسی پیشرفته", grade3: "ساختمان داده و الگوریتم", grade4: "ریاضیات گسسته", grade5: "سیستم‌های عامل", grade6: "شبکه‌های کامپیوتری", grade7: "هوش مصنوعی", grade8: "طراحی پایگاه داده", eduTitle: "کارشناسی مهندسی کامپیوتر", eduSchool: "دانشگاه صنعتی امیرکبیر (پلی‌تکنیک تهران)", coursesLabel: "تدریس", coursesTitle: "دوره‌های تدریس‌شده", coursesIntro: "موضوعات آموزشی و منابع مرتبط با دوره‌ها.", course1: "مبانی برنامه‌نویسی و حل مسئله", course2: "برنامه‌نویسی پایتون", course3: "مبانی پایگاه داده و SQL", course4: "ساختمان داده و الگوریتم‌ها", courseDesc: "مسیر آموزشی مقدماتی همراه با مثال‌ها و تمرین‌های کاربردی.", maktabLink: "مشاهده در مکتب‌خونه ↗", cafeLink: "مشاهده در کافه‌تدریس ↗", courseNote: "این چهار کارت صرفاً نمونه‌ی نمایشی‌اند؛ لینک‌ها به منابع پلتفرم‌های آموزشی می‌روند و به معنی انتشار یا تدریس این دوره‌ها توسط من نیستند.", projectsLabel: "نمونه‌کارها", projectsTitle: "پروژه‌ها", projectsIntro: "چند پروژه منتخب از مخازن گیت‌هاب من.", libText: "سامانه مدیریت کتابخانه با Java شامل نقش‌های کاربری، امانت و بازگشت منابع، خرید، محاسبه جریمه، گزارش‌گیری و ثبت رویدادها.", bankText: "سامانه بانکی با Python و Tkinter شامل احراز هویت، مدیریت حساب، عملیات مالی، تاریخچه تراکنش‌ها و پیاده‌سازی ساختارهای داده.", pacText: "بازی پک‌من با زبان C و کتابخانه Raylib همراه با افکت صوتی، جدول ۱۰ رکورد برتر و قابلیت بازپخش بازی.", fernetText: "ابزاری ساده برای تولید کلید رمزنگاری و رمزگذاری یا رمزگشایی متن با استفاده از Fernet.", repo: "مشاهده مخزن ↗", contactLabel: "در ارتباط باشیم", contactTitle: "بیایید با هم چیزی عالی بسازیم.", contactText: "برای همکاری، مطرح‌کردن ایده یا فرصت‌های حرفه‌ای خوشحال می‌شوم از شما بشنوم.", emailLabel: "ایمیل", footer: "با دقت ساخته شده است.",courseC: "آموزش برنامه‌نویسی به زبان C",courseCDesc: "آموزش مفاهیم برنامه‌نویسی با زبان C.",courseCLink: "مشاهده دوره ↗",coursePython: "آموزش برنامه‌نویسی به زبان Python",coursePythonDesc: "آموزش برنامه‌نویسی با زبان پایتون.",coursePythonLink: "مشاهده دوره ↗"}
+    };
+    let lang = "en"; const root = document.documentElement;
+    function setLang(x) {lang = x; root.lang = x; root.dir = x === "fa" ? "rtl" : "ltr"; document.querySelectorAll("[data-k]").forEach(e => {const k = e.dataset.k; if (T[x][k]) e.textContent = T[x][k]}); document.getElementById("lang").textContent = x === "en" ? "فا" : "EN"; document.title = x === "fa" ? "امیدرضا قربانی | رزومه و نمونه‌کار" : "Omidreza Ghorbani | Portfolio"; document.documentElement.style.setProperty("--font", x === "fa" ? "Vazirmatn" : "DM Sans")}
+    document.getElementById("lang").addEventListener("click", () => setLang(lang === "en" ? "fa" : "en"));
+    document.getElementById("theme").addEventListener("click", () => {root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light"; document.getElementById("theme").textContent = root.dataset.theme === "light" ? "☾" : "☼"; const meta = document.querySelector('meta[name="theme-color"]'); if (meta) meta.content = root.dataset.theme === "light" ? "#f4f6fc" : "#080b16"});
+    document.getElementById("menu").addEventListener("click", () => document.getElementById("links").classList.toggle("open"));
+    document.querySelectorAll(".links a").forEach(a => a.addEventListener("click", () => document.getElementById("links").classList.remove("open")));
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const progress = document.getElementById("progress"); function updateProgress() {const h = document.documentElement.scrollHeight - innerHeight; progress.style.width = (h > 0 ? scrollY / h * 100 : 0) + "%"} addEventListener("scroll", updateProgress, {passive: true}); updateProgress();
+    const observer = new IntersectionObserver(entries => entries.forEach(e => {if (e.isIntersecting) {e.target.classList.add("visible"); observer.unobserve(e.target)} }), {threshold: .12}); document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+    const sections = [...document.querySelectorAll("main section[id]")], navLinks = [...document.querySelectorAll(".links a")]; const navObserver = new IntersectionObserver(entries => entries.forEach(e => {if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id))}), {rootMargin: "-35% 0px -55% 0px"}); sections.forEach(s => navObserver.observe(s));
+  </script>
+</body>
+
+</html>
