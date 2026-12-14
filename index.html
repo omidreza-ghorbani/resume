@@ -3020,6 +3020,7 @@
     };
     let lang = "en"; const root = document.documentElement;
     function setLang(x) {lang = x; root.lang = x; root.dir = x === "fa" ? "rtl" : "ltr"; document.querySelectorAll("[data-k]").forEach(e => {const k = e.dataset.k; if (T[x][k]) e.textContent = T[x][k]}); document.getElementById("lang").textContent = x === "en" ? "فا" : "EN"; document.title = x === "fa" ? "امیدرضا قربانی | رزومه و نمونه‌کار" : "Omidreza Ghorbani | Portfolio"; document.documentElement.style.setProperty("--font", x === "fa" ? "Vazirmatn" : "DM Sans")}
+    setLang("en");
     document.getElementById("lang").addEventListener("click", () => setLang(lang === "en" ? "fa" : "en"));
     document.getElementById("theme").addEventListener("click", () => {root.dataset.theme = root.dataset.theme === "light" ? "dark" : "light"; document.getElementById("theme").textContent = root.dataset.theme === "light" ? "☾" : "☼"; const meta = document.querySelector('meta[name="theme-color"]'); if (meta) meta.content = root.dataset.theme === "light" ? "#f4f6fc" : "#080b16"});
     document.getElementById("menu").addEventListener("click", () => document.getElementById("links").classList.toggle("open"));
