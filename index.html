@@ -2809,12 +2809,37 @@
       }
     }
 
+  
+    /* Phone tilt control */
+    #tilt-enable {
+      display: none;
+      position: fixed;
+      z-index: 35;
+      left: 14px;
+      bottom: calc(14px + env(safe-area-inset-bottom));
+      border: 1px solid color-mix(in srgb, var(--cyan) 48%, var(--line));
+      border-radius: 999px;
+      padding: 9px 14px;
+      background: color-mix(in srgb, var(--panel) 88%, transparent);
+      color: var(--text);
+      box-shadow: 0 8px 28px rgba(0,0,0,.18);
+      backdrop-filter: blur(14px);
+      font-size: 12px;
+      line-height: 1.4;
+    }
+    @media (pointer: coarse) {
+      #tilt-enable { display: block; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      #tilt-enable { transition: none; }
+    }
+
   </style>
 </head>
 
 <body>
   <div id="progress"></div>
-  <div class="ambient" aria-hidden="true"><canvas id="neural-field"></canvas><i class="orb one"></i><i class="orb two"></i><i class="orb three"></i></div>
+  <div class="ambient" aria-hidden="true"><canvas id="neural-field"></canvas><i class="orb one"></i><i class="orb two"></i><i class="orb three"></i></div><button id="tilt-enable" type="button" aria-label="فعال‌سازی حرکت با شیب گوشی">↗ حرکت با گوشی</button>
   <header class="top">
     <div class="wrap nav"><a class="logo" href="#home">OG</a>
       <nav class="links" id="links"><a href="#about" data-k="navAbout">About</a><a href="#education"
@@ -3058,17 +3083,20 @@
     const observer = new IntersectionObserver(entries => entries.forEach(e => {if (e.isIntersecting) {e.target.classList.add("visible"); observer.unobserve(e.target)} }), {threshold: .12}); document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
     const sections = [...document.querySelectorAll("main section[id]")], navLinks = [...document.querySelectorAll(".links a")]; const navObserver = new IntersectionObserver(entries => entries.forEach(e => {if (e.isIntersecting) navLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + e.target.id))}), {rootMargin: "-35% 0px -55% 0px"}); sections.forEach(s => navObserver.observe(s));
 
-    // Lightweight interactive neural network. The pointer gently attracts nearby nodes.
+    // Interactive neural network: mouse on desktop, device tilt on phones.
     (() => {
       const canvas = document.getElementById("neural-field");
       if (!canvas) return;
-
       const ctx = canvas.getContext("2d", { alpha: true });
       if (!ctx) return;
 
-      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       const coarsePointer = window.matchMedia("(pointer: coarse)").matches;
-      const state = { width: 0, height: 0, dpr: 1, nodes: [], pointer: { x: -1000, y: -1000, active: false }, frame: 0 };
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const state = {
+        width: 0, height: 0, dpr: 1, nodes: [], frame: 0,
+        pointer: { x: -1000, y: -1000, active: false },
+        tilt: { x: 0, y: 0, targetX: 0, targetY: 0, enabled: false }
+      };
       const rootStyle = getComputedStyle(document.documentElement);
       const colors = {
         cyan: rootStyle.getPropertyValue("--cyan").trim() || "#62e8d1",
@@ -3077,6 +3105,7 @@
       };
       const maxNodes = coarsePointer ? 34 : 66;
       const connectionDistance = coarsePointer ? 105 : 135;
+      const tiltButton = document.getElementById("tilt-enable");
 
       function resize() {
         const rect = canvas.getBoundingClientRect();
@@ -3086,15 +3115,12 @@
         canvas.width = Math.round(state.width * state.dpr);
         canvas.height = Math.round(state.height * state.dpr);
         ctx.setTransform(state.dpr, 0, 0, state.dpr, 0, 0);
-
         const count = Math.min(maxNodes, Math.max(18, Math.round(state.width * state.height / 21000)));
         state.nodes = Array.from({ length: count }, () => ({
-          x: Math.random() * state.width,
-          y: Math.random() * state.height,
-          vx: (Math.random() - .5) * (reducedMotion ? 0 : .22),
-          vy: (Math.random() - .5) * (reducedMotion ? 0 : .22),
-          radius: Math.random() * 1.35 + .7,
-          phase: Math.random() * Math.PI * 2
+          x: Math.random() * state.width, y: Math.random() * state.height,
+          vx: (Math.random() - .5) * (reducedMotion ? .07 : .22),
+          vy: (Math.random() - .5) * (reducedMotion ? .07 : .22),
+          radius: Math.random() * 1.35 + .7, phase: Math.random() * Math.PI * 2
         }));
       }
 
@@ -3103,29 +3129,65 @@
         state.pointer.y = event.clientY;
         state.pointer.active = true;
       }
+      function pointerLeave() { state.pointer.active = false; }
 
-      function pointerLeave() {
-        state.pointer.active = false;
+      function handleOrientation(event) {
+        // Clamp and normalize device angles so both portrait and landscape remain gentle.
+        const gamma = Number.isFinite(event.gamma) ? event.gamma : 0; // left/right
+        const beta = Number.isFinite(event.beta) ? event.beta : 0;   // forward/back
+        state.tilt.targetX = Math.max(-1, Math.min(1, gamma / 28));
+        state.tilt.targetY = Math.max(-1, Math.min(1, (beta - 35) / 35));
+        state.tilt.enabled = true;
+        if (tiltButton) {
+          tiltButton.textContent = "✓ حرکت گوشی فعال است";
+          tiltButton.setAttribute("aria-label", "حرکت گوشی فعال است");
+          tiltButton.style.opacity = ".58";
+        }
+      }
+
+      async function enableTilt() {
+        if (!("DeviceOrientationEvent" in window)) {
+          if (tiltButton) tiltButton.textContent = "حسگر حرکت در دسترس نیست";
+          return;
+        }
+        try {
+          // iOS 13+ requires permission to be requested from a user gesture.
+          if (typeof DeviceOrientationEvent.requestPermission === "function") {
+            const permission = await DeviceOrientationEvent.requestPermission();
+            if (permission !== "granted") {
+              if (tiltButton) tiltButton.textContent = "اجازه حسگر داده نشد";
+              return;
+            }
+          }
+          window.addEventListener("deviceorientation", handleOrientation, true);
+          if (tiltButton) tiltButton.textContent = "گوشی را کمی حرکت بده";
+        } catch (error) {
+          if (tiltButton) tiltButton.textContent = "فعال‌سازی دوباره";
+        }
       }
 
       function draw() {
         ctx.clearRect(0, 0, state.width, state.height);
+        // Smooth sensor values to avoid jitter; tilt shifts the whole field and gently steers particles.
+        state.tilt.x += (state.tilt.targetX - state.tilt.x) * .055;
+        state.tilt.y += (state.tilt.targetY - state.tilt.y) * .055;
+        const shiftX = state.tilt.x * (coarsePointer ? 24 : 12);
+        const shiftY = state.tilt.y * (coarsePointer ? 24 : 12);
+        ctx.save();
+        ctx.translate(shiftX, shiftY);
+
         const nodes = state.nodes;
         const pointer = state.pointer;
-
         for (let i = 0; i < nodes.length; i++) {
           const a = nodes[i];
-
-          if (!reducedMotion) {
-            a.x += a.vx;
-            a.y += a.vy;
-            if (a.x < -8 || a.x > state.width + 8) a.vx *= -1;
-            if (a.y < -8 || a.y > state.height + 8) a.vy *= -1;
-          }
+          // Keep a very subtle idle drift even when Reduce Motion is enabled.
+          a.x += a.vx + state.tilt.x * (coarsePointer ? .16 : .035);
+          a.y += a.vy + state.tilt.y * (coarsePointer ? .16 : .035);
+          if (a.x < -8 || a.x > state.width + 8) a.vx *= -1;
+          if (a.y < -8 || a.y > state.height + 8) a.vy *= -1;
 
           if (pointer.active && !reducedMotion) {
-            const dx = pointer.x - a.x;
-            const dy = pointer.y - a.y;
+            const dx = pointer.x - a.x, dy = pointer.y - a.y;
             const distance = Math.hypot(dx, dy);
             if (distance < 190 && distance > 1) {
               const force = (1 - distance / 190) * .012;
@@ -3133,24 +3195,17 @@
               a.vy += dy * force * .018;
             }
           }
-
           a.vx = Math.max(-.42, Math.min(.42, a.vx));
           a.vy = Math.max(-.42, Math.min(.42, a.vy));
 
           for (let j = i + 1; j < nodes.length; j++) {
             const b = nodes[j];
-            const dx = a.x - b.x;
-            const dy = a.y - b.y;
-            const distance = Math.hypot(dx, dy);
+            const distance = Math.hypot(a.x - b.x, a.y - b.y);
             if (distance < connectionDistance) {
-              const alpha = (1 - distance / connectionDistance) * .22;
               ctx.strokeStyle = colors.accent;
-              ctx.globalAlpha = alpha;
+              ctx.globalAlpha = (1 - distance / connectionDistance) * .22;
               ctx.lineWidth = .7;
-              ctx.beginPath();
-              ctx.moveTo(a.x, a.y);
-              ctx.lineTo(b.x, b.y);
-              ctx.stroke();
+              ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
             }
           }
 
@@ -3160,42 +3215,39 @@
               ctx.strokeStyle = colors.cyan;
               ctx.globalAlpha = (1 - distance / 175) * .38;
               ctx.lineWidth = .85;
-              ctx.beginPath();
-              ctx.moveTo(a.x, a.y);
-              ctx.lineTo(pointer.x, pointer.y);
-              ctx.stroke();
+              ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(pointer.x, pointer.y); ctx.stroke();
             }
           }
-
-          ctx.globalAlpha = .45 + Math.sin(a.phase + state.frame * .012) * .12;
+          ctx.globalAlpha = .45 + Math.sin(a.phase + state.frame * (reducedMotion ? .004 : .012)) * .12;
           ctx.fillStyle = i % 5 === 0 ? colors.pink : colors.cyan;
-          ctx.beginPath();
-          ctx.arc(a.x, a.y, a.radius, 0, Math.PI * 2);
-          ctx.fill();
+          ctx.beginPath(); ctx.arc(a.x, a.y, a.radius, 0, Math.PI * 2); ctx.fill();
         }
 
         if (pointer.active && !reducedMotion) {
           const glow = ctx.createRadialGradient(pointer.x, pointer.y, 0, pointer.x, pointer.y, 115);
           glow.addColorStop(0, "rgba(98,232,209,.10)");
           glow.addColorStop(1, "rgba(98,232,209,0)");
-          ctx.globalAlpha = 1;
-          ctx.fillStyle = glow;
-          ctx.beginPath();
-          ctx.arc(pointer.x, pointer.y, 115, 0, Math.PI * 2);
-          ctx.fill();
+          ctx.globalAlpha = 1; ctx.fillStyle = glow;
+          ctx.beginPath(); ctx.arc(pointer.x, pointer.y, 115, 0, Math.PI * 2); ctx.fill();
         }
-
+        ctx.restore();
         ctx.globalAlpha = 1;
         state.frame++;
-        if (!reducedMotion) state.raf = requestAnimationFrame(draw);
+        if (!document.hidden) requestAnimationFrame(draw);
       }
 
       resize();
       draw();
-      if (!reducedMotion) {
-        window.addEventListener("resize", resize, { passive: true });
+      window.addEventListener("resize", resize, { passive: true });
+      if (!coarsePointer) {
         window.addEventListener("pointermove", pointerMove, { passive: true });
         window.addEventListener("pointerleave", pointerLeave, { passive: true });
+      }
+      if (tiltButton) tiltButton.addEventListener("click", enableTilt);
+      // Some Android browsers dispatch orientation without a permission prompt; still require the tap on iOS.
+      if (coarsePointer && typeof DeviceOrientationEvent !== "undefined" &&
+          typeof DeviceOrientationEvent.requestPermission !== "function") {
+        window.addEventListener("deviceorientation", handleOrientation, true);
       }
     })();
 
