@@ -1387,18 +1387,56 @@
       }
     }
 
-    .hero:after {
+    /* Keep the decorative orbit behind the introduction text, never behind the portrait. */
+    .hero-copy:after {
       content: "";
       position: absolute;
       width: 420px;
       height: 420px;
-      right: 4%;
-      top: 12%;
+      left: 7%;
+      right: auto;
+      top: 7%;
+      z-index: -1;
       border-radius: 50%;
       border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
       box-shadow: 0 0 90px color-mix(in srgb, var(--accent) 12%, transparent), inset 0 0 80px color-mix(in srgb, var(--cyan) 8%, transparent);
       animation: ringBreath 8s ease-in-out infinite;
       pointer-events: none
+    }
+
+    html[dir=rtl] .hero-copy:after {
+      left: auto;
+      right: 7%
+    }
+
+    @media(max-width:850px) {
+      .hero-copy:after {
+        width: 350px;
+        height: 350px;
+        left: 2%;
+        top: 2%
+      }
+
+      html[dir=rtl] .hero-copy:after {
+        left: auto;
+        right: 2%
+      }
+    }
+
+    @media(max-width:650px) {
+      .hero-copy:after {
+        width: min(78vw, 310px);
+        height: min(78vw, 310px);
+        left: 50%;
+        right: auto;
+        top: 0;
+        transform: translateX(-50%)
+      }
+
+      html[dir=rtl] .hero-copy:after {
+        left: 50%;
+        right: auto
+      }
     }
 
     @keyframes ringBreath {
