@@ -2877,6 +2877,64 @@
       }
     }
 
+  
+    /* Keep RTL layouts correctly fitted on touch devices, even when zoom changes CSS breakpoints. */
+    @media (hover: none) and (pointer: coarse) {
+      html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
+      }
+
+      .wrap {
+        width: min(calc(100% - 30px), 560px) !important;
+        max-width: 100% !important;
+        margin-inline: auto !important;
+      }
+
+      .section > .wrap {
+        display: grid !important;
+        grid-template-columns: minmax(0, 1fr) !important;
+        column-gap: 0 !important;
+        width: min(calc(100% - 30px), 560px) !important;
+        margin-inline: auto !important;
+      }
+
+      .section > .wrap > *,
+      .section > .wrap > :not(.section-head) {
+        grid-column: 1 / -1 !important;
+        min-width: 0 !important;
+        width: 100%;
+        max-width: 100%;
+      }
+
+      .section-head {
+        position: static !important;
+        width: 100%;
+        max-width: 100%;
+      }
+
+      #contact > .wrap {
+        grid-template-columns: minmax(0, 1fr) !important;
+        grid-template-areas: "contact-title" "contact-cards" !important;
+      }
+
+      #contact > .wrap > .contact-heading,
+      #contact > .wrap > .contact-grid {
+        grid-column: 1 / -1 !important;
+        width: 100% !important;
+        max-width: 100% !important;
+      }
+
+      .grades-grid,
+      .courses,
+      .projects,
+      .contact-grid {
+        min-width: 0;
+        max-width: 100%;
+      }
+    }
+
   </style>
 </head>
 
