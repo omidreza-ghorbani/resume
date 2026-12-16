@@ -3070,7 +3070,7 @@
       const state = {
         width: 0, height: 0, dpr: 1, nodes: [], frame: 0,
         pointer: { x: -1000, y: -1000, active: false },
-        tilt: { x: 0, y: 0, targetX: 0, targetY: 0, seen: false }
+        tilt: { x: 0, y: 0, targetX: 0, targetY: 0, seen: false, betaBase: null }
       };
       const rootStyle = getComputedStyle(document.documentElement);
       const colors = {
@@ -3107,9 +3107,15 @@
 
       function handleOrientation(event) {
         if (!Number.isFinite(event.gamma) || !Number.isFinite(event.beta)) return;
-        // More responsive mapping: modest phone tilts produce clearly visible movement.
+        // Keep horizontal response, but calibrate vertical movement to the phone's
+        // starting posture instead of assuming a fixed beta angle (e.g. 35 degrees).
         state.tilt.targetX = Math.max(-1, Math.min(1, event.gamma / 17));
-        state.tilt.targetY = Math.max(-1, Math.min(1, (event.beta - 35) / 22));
+        if (state.tilt.betaBase === null) state.tilt.betaBase = event.beta;
+        let betaDelta = event.beta - state.tilt.betaBase;
+        // Normalize the delta across the -180/180 degree boundary.
+        if (betaDelta > 180) betaDelta -= 360;
+        if (betaDelta < -180) betaDelta += 360;
+        state.tilt.targetY = Math.max(-1, Math.min(1, betaDelta / 18));
         state.tilt.seen = true;
       }
 
